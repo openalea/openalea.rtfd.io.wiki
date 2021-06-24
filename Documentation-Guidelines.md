@@ -7,6 +7,7 @@ Openalea uses autodoc from Sphinx to compile automatically the documentation fro
 
 ### Basic style
 - Docstrings must be surrounded by triple quotes
+
 - Parameters must follow the following schema :
 ```
 Parameters
@@ -16,6 +17,7 @@ Var1 : type
 Var2
     Description of `Var2` (type not specified)
 ``` 
+
 - Returns are pretty similar : 
 ```
 Returns
@@ -23,6 +25,7 @@ Returns
 Var3 : int
     Description `Var3`
 ```
+
 - Errors can be detailed in a special field : 
 ```
 Raises
