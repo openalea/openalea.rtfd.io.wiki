@@ -10,5 +10,5 @@ Welcome to the wiki of the Openalea documentation.
 
 ### Guidelines
 - [How to Document a Python Package](wiki/Documentation-Guidelines)
-- [...](wiki/idk)
+- [Autodoc](wiki/idk)
 - [Examples](wiki/Documentation-Examples)
