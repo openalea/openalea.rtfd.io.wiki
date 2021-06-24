@@ -15,7 +15,7 @@ def Function(x: int, y: float, z: str = None) -> int:
     z : String
         Additional info about  `z`
 
-    Additional information cant fit here. 
+    Additional information can fit here. 
 
     Returns
     -------
