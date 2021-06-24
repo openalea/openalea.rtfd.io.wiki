@@ -5,7 +5,7 @@ To get to explain how code works, we need to get some documentation in our code,
 
 Openalea uses autodoc from Sphinx to compile automatically the documentation from docstrings, given that they are correctly formatted.
 
-### Basic style
+### Docstring style chart
 
 - You can see an example of documentation [here](wiki/Documentation-Examples)
 - Docstrings must be surrounded by triple quotes
