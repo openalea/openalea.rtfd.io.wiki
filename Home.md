@@ -4,7 +4,7 @@ Contribute
 - [How to contribute](wiki/contribute)
 
 Install
-- [How to install Openalea](wiki/Install) <- Dunno is its for only OA.rtfd.io or not
+- [How to install Openalea](wiki/Install) <- Dunno is pertinent or not
 
 Guidelines
 - [How to Document a Python Package](wiki/Documentation-Guidelines)
