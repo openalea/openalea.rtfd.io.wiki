@@ -1,4 +1,6 @@
-Welcome to the openalea.rtfd.io wiki!
+Welcome to the wiki of the Openalea documentation.
+
+## Summary
 
 Contribute
 - [How to contribute](wiki/contribute)
