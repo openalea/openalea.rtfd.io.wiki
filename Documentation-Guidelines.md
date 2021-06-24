@@ -3,6 +3,6 @@ To get to explain how code works, we need to get some documentation in our code,
 
 ## Docstrings
 Openalea uses autodoc from Sphinx to compile automatically the documentation from docstrings, given that they are correctly formatted.
-To learn about that, please see the [docstring guide](Documentation-guidelines/Docstring-Guide).
 
+We use the NumPy docstring style, with more information [here](https://numpydoc.readthedocs.io/en/latest/format.html#style-guide)
 ## API documentation
