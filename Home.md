@@ -1,5 +1,7 @@
 Welcome to the wiki of the Openalea documentation.
 
+Access to [the website of Openalea](https://openalea.readthedocs.io/en/latest/) 
+
 ## Summary
 
 ### Contribute
