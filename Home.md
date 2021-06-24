@@ -1,6 +1,7 @@
 Welcome to the openalea.rtfd.io wiki!
 
-Guidelines
+Contribute
 - [How to contribute](wiki/contribute)
+Guidelines
 - [How to Document a Python Package](wiki/Documentation-Guidelines)
-- [How to not getting started]
+- [...](wiki/idk)
