@@ -1,1 +1,8 @@
-# Write the doc
+# Documentation
+To get to explain how code works, we need to get some documentation in our code, and in this document, you have some of the rules we created for Openalea.
+
+## Docstrings
+Openalea uses autodoc from Sphinx to compile automatically the documentation from docstrings, given that they are correctly formatted.
+To learn about that, please see the [docstring guide](Documentation-guidelines/Docstring-Guide).
+
+## API documentation
