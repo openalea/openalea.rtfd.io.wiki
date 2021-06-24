@@ -6,6 +6,8 @@ To get to explain how code works, we need to get some documentation in our code,
 Openalea uses autodoc from Sphinx to compile automatically the documentation from docstrings, given that they are correctly formatted.
 
 ### Basic style
+
+- You can see an example of documentation [here](wiki/Documentation-Examples)
 - Docstrings must be surrounded by triple quotes
 
 - Parameters must follow the following schema :
@@ -33,5 +35,6 @@ Raises
 ErrorRaised
     Brief explanation of the error.
 ```
+
 We use the NumPy docstring style, with more information [here](https://numpydoc.readthedocs.io/en/latest/format.html#style-guide)
 ## API documentation
