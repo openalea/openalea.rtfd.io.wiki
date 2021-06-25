@@ -1,6 +1,36 @@
 # Documentation
 To get to explain how code works, we need to get some documentation in our code, and in this document, you have some of the rules we created for Openalea.
 
+## Sphinx theme
+To stay in the same style as us, you need to work with the [Read the Docs Sphinx Theme](https://docs.conda.io/en/latest/miniconda.html).
+The theme can be installed like this : 
+
+`pip install sphinx_rtd_theme`
+
+Once you’ve installed the theme, write in your conf.py file :
+
+`
+html_theme = "sphinx_rtd_theme"
+`
+
+Then write in the same file : 
+
+`
+html_theme_options = {
+         'logo_only': True
+}
+`
+
+## Openalea logo
+
+Download the OpenAlea logo and put it your ``_static`` directory and then write in your ``conf.py`` file
+
+
+```
+html_static_path = ['_static']
+html_logo = "_static/openalea_web.svg"
+```
+
 ## Docstrings
 
 Openalea uses autodoc from Sphinx to compile automatically the documentation from docstrings, given that they are correctly formatted.
