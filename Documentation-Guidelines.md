@@ -7,7 +7,7 @@ To get to explain how code works, we need to get some documentation in our code,
 - [README file](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines#writing-the-readme-file)
 - [API documentation](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines#api-documentation)
 
-## Sphinx theme --- [Go to start](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines#summary)
+## Sphinx theme
 To stay in the same style as us, you need to work with the [Read the Docs Sphinx Theme](https://docs.conda.io/en/latest/miniconda.html).
 The theme can be installed like this : 
 
@@ -37,8 +37,7 @@ html_static_path = ['_static']
 html_logo = "_static/openalea_web.svg"
 ```
 
-## Docstrings --- [Go to start](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines#summary)
-
+## Docstrings
 Openalea uses autodoc from Sphinx to compile automatically the documentation from docstrings, given that they are correctly formatted.
 
 ### Docstring style chart
@@ -106,7 +105,7 @@ def Function(x: int, y: float, z: str = None) -> int:
     pass
 ```
 
-## Writing the README file --- [Go to start](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines#summary)
+## Writing the README file
 
 README files are generally using Markdown in our packages, and need to contain information among those : 
 
@@ -121,4 +120,4 @@ README files are generally using Markdown in our packages, and need to contain i
 - Credits
 
 
-## API documentation --- [Go to start](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines#summary)
+## API documentation
