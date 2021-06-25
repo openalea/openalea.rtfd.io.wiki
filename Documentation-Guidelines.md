@@ -1,6 +1,12 @@
 # Documentation
 To get to explain how code works, we need to get some documentation in our code, and in this document, you have some of the rules we created for Openalea.
 
+Summary : 
+- [Sphinx theme](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines/_edit#sphinx-theme)
+- [Docstrings](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines/_edit#Docstrings)
+- [README file](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines/_edit#writing-the-readme-file)
+- [API documentation](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines/_edit#api-documentation)
+
 ## Sphinx theme
 To stay in the same style as us, you need to work with the [Read the Docs Sphinx Theme](https://docs.conda.io/en/latest/miniconda.html).
 The theme can be installed like this : 
@@ -21,7 +27,7 @@ html_theme_options = {
 }
 `
 
-## Openalea logo
+### Openalea logo
 
 Download the OpenAlea logo and put it your ``_static`` directory and then write in your ``conf.py`` file
 
@@ -68,7 +74,7 @@ ErrorRaised
 
 We use the NumPy docstring style, with more information [here](https://numpydoc.readthedocs.io/en/latest/format.html#style-guide)
 
-## Docstring example
+### Docstring example
 Here is an example of a documented function
 
 ```
