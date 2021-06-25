@@ -1,7 +1,7 @@
 # Documentation
 To get to explain how code works, we need to get some documentation in our code, and in this document, you have some of the rules we created for Openalea.
 
-Summary : 
+## Summary : 
 - [Sphinx theme](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines/_edit#sphinx-theme)
 - [Docstrings](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines/_edit#Docstrings)
 - [README file](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines/_edit#writing-the-readme-file)
