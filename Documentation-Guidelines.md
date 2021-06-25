@@ -71,7 +71,7 @@ ErrorRaised
     Brief explanation of the error.
 ```
 
-We use the NumPy docstring style, with more information [here](https://numpydoc.readthedocs.io/en/latest/format.html#style-guide)
+We use the NumPy docstring style, with more information [here](https://numpydoc.readthedocs.io/en/latest/format.html#style-guide).
 
 ### Docstring example
 Here is an example of a documented function
@@ -119,5 +119,6 @@ README files are generally using Markdown in our packages, and need to contain i
 - Bugs
 - Credits
 
+The more information the better, and don't forget to address your README to non-specialists of Python.
 
 ## API documentation
