@@ -1,4 +1,4 @@
-### Coding Guidelines 
+# Coding Guidelines 
 
 Refers to [PEP8](https://www.python.org/dev/peps/pep-0008/) for general guidelines on Python code.
 
