@@ -10,6 +10,3 @@ Welcome to the wiki of the Openalea documentation, creating access to [the websi
 
 ### Guidelines
 - [How to Document a Python Package](wiki/Documentation-Guidelines)
-- [Configure Sphinx](wiki/Sphinx-Configuration)
-- [Autodoc](wiki/idk)
-- [Examples](wiki/Documentation-Examples)
