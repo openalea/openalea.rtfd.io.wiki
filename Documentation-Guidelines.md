@@ -108,8 +108,17 @@ def Function(x: int, y: float, z: str = None) -> int:
 
 ## Writing the README file
 
-README files are generally using Markdown in our packages, and need to contain some information : 
+README files are generally using Markdown in our packages, and need to contain information among those : 
 
-- 
+- Documentation : Link to the official documentation of the package
+- Configuration : What do you need to install this package
+- Installation : how to install the module from a shell
+- Usage : Short tutorial on how to use the module for a non-specialized audience
+- Contribution : link to [Git workflow](http://virtualplants.github.io/contribute/devel/git-workflow.html)
+- File manifest : list of files
+- Copyright and licensing
+- Bugs
+- Credits
+
 
 ## API documentation
