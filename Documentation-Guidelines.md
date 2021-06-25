@@ -68,7 +68,7 @@ ErrorRaised
 
 We use the NumPy docstring style, with more information [here](https://numpydoc.readthedocs.io/en/latest/format.html#style-guide)
 
-# Docstring example
+## Docstring example
 Here is an example of a documented function
 
 ```
@@ -99,5 +99,11 @@ def Function(x: int, y: float, z: str = None) -> int:
     """
     pass
 ```
+
+## Writing the README file
+
+README files are generally using Markdown in our packages, and need to contain some information : 
+
+- 
 
 ## API documentation
