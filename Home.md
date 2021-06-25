@@ -13,4 +13,5 @@ Welcome to the wiki of the Openalea documentation, creating access to [the websi
 - [Coding guidelines](wiki/coding-guidelines)
 - [Dockers](wiki/dockers)
 
-### [Continuous integration](wiki/Continuous-integration)
+### Continuous integration
+- [Setting up the continuous integration](wiki/Continuous-integration)
