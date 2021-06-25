@@ -6,7 +6,7 @@ Welcome to the wiki of the Openalea documentation, creating access to [the websi
 - [How to contribute](wiki/contribute)
 
 ### Install
-- [How to install Openalea](wiki/Install) <- Dunno if it is pertinent or not
+- [How to install Openalea](wiki/Install)
 
 ### Guidelines
 - [How to Document a Python Package](wiki/Documentation-Guidelines)
