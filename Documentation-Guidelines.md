@@ -7,7 +7,7 @@ To get to explain how code works, we need to get some documentation in our code,
 - [README file](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines#writing-the-readme-file)
 - [API documentation](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines#api-documentation)
 
-## Sphinx theme
+## Sphinx theme ### [Go to start](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines#summary-)
 To stay in the same style as us, you need to work with the [Read the Docs Sphinx Theme](https://docs.conda.io/en/latest/miniconda.html).
 The theme can be installed like this : 
 
