@@ -107,18 +107,20 @@ def function(x: int, y: float, z: str = None) -> int:
 
 ## Writing the README file
 
-README files are generally using Markdown in our packages, and need to contain information among those : 
+README files are generally using Markdown in our packages, and should contain the following information : 
 
-- Documentation : Link to the official documentation of the package
-- Configuration : What do you need to install this package
-- Installation : how to install the module from a shell
+- Information about the package : 
+    - Authors
+    - Institute 
+    - Status : what is is, which language it uses (e.g. : Python package)
+    - License
+    - URL of the official website
+- Description : What does the package do.
+- Installation : How to install the package from a shell.
+- Configuration : What do you need to install this package.
 - Usage : Short tutorial on how to use the module for a non-specialized audience
-- Contribution : link to [Git workflow](http://virtualplants.github.io/contribute/devel/git-workflow.html)
-- File manifest : list of files
-- Copyright and licensing
 - Bugs
-- Credits
+- Contribution : link to [Git workflow](http://virtualplants.github.io/contribute/devel/git-workflow.html)
 
-The more information the better, and don't forget to address your README to non-specialists of Python.
 
 ## API documentation
