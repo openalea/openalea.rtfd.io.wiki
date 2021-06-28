@@ -77,7 +77,7 @@ We use the NumPy docstring style, with more information [here](https://numpydoc.
 Here is an example of a documented function
 
 ```
-def Function(x: int, y: float, z: str = None) -> int:
+def function(x: int, y: float, z: str = None) -> int:
     """
     Main purpose of the function.
 
