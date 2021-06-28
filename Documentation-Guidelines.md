@@ -1,5 +1,5 @@
 # Documentation
-To get to explain how code works, we need to get some documentation in our code, and in this document, you have some of the rules we created for Openalea.
+To get to explain how code works, we need to get some documentation in our code, and in this document, you have some of the rules we created for OpenAlea.
 
 ## Summary
 - [Sphinx theme](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines#sphinx-theme)
@@ -27,7 +27,7 @@ html_theme_options = {
 }
 `
 
-### Openalea logo
+### OpenAlea logo
 
 Download the OpenAlea logo and put it your ``_static`` directory and then write in your ``conf.py`` file
 
@@ -38,7 +38,7 @@ html_logo = "_static/openalea_web.svg"
 ```
 
 ## Docstrings
-Openalea uses autodoc from Sphinx to compile automatically the documentation from docstrings, given that they are correctly formatted.
+OpenAlea uses autodoc from Sphinx to compile automatically the documentation from docstrings, given that they are correctly formatted.
 
 ### Docstring style chart
 
