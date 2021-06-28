@@ -12,9 +12,9 @@ So all code, documentation and changes must be done in Python 3.
 
 In Python, Namespaces packages (nspkg) are quite useful to easily import packages via ```pip install``` , ```python install```, or ```conda install```.
 They are divided in 3 types : 
-- pkg_ressources nspkg
-- pkgutil nspkg
-- Native nspkg (aka [PEP420](https://www.python.org/dev/peps/pep-0420))
+- [pkg_ressources](https://setuptools.readthedocs.io/en/latest/pkg_resources.html#)
+- [pkgutil](https://docs.python.org/3/library/pkgutil.html)
+- Native namespaces packages (aka [PEP420](https://www.python.org/dev/peps/pep-0420))
 
 The main difference is that a ```__init__.py``` file can be absent from Native namespaces, while mandatory for the others.
 The path of a Native namespace namespace will be like : 
