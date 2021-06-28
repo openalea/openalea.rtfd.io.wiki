@@ -1,4 +1,4 @@
-Welcome to the wiki of the Openalea documentation, creating access to [the website of Openalea](https://openalea.readthedocs.io/en/latest/) 
+Welcome to the wiki of the OpenAlea documentation, creating access to [the website of OpenAlea](https://openalea.readthedocs.io/en/latest/) 
 
 ## Summary
 
