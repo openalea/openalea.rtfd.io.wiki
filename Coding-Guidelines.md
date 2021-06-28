@@ -4,7 +4,7 @@ Refers to [PEP8](https://www.python.org/dev/peps/pep-0008/) for general guidelin
 
 ## Python version
 
-While some of the Openalea modules are still in Python 2, we are currently modifying Openalea to be working in Python 3, while there will be another branch which will contain a Python 2 compatible version.
+While some of the OpenAlea modules are still in Python 2, we are currently modifying OpenAlea to be working in Python 3, while there will be another branch which will contain a Python 2 compatible version.
 
 So all code, documentation and changes must be done in Python 3.
 
@@ -38,7 +38,7 @@ openalea/
 ```
 Also, pkg_ressources and pkgutil namespaces are compatible with Python 2, and pkg_ressources is dependant on SetupTools to work.
 
-Currently, Openalea uses pkg_ressources nspkg. They were used back in Python 2, and now they can cause compatibility problems when different modules from the same namespaces are installed using different commands.
+Currently, OpenAlea uses pkg_ressources nspkg. They were used back in Python 2, and now they can cause compatibility problems when different modules from the same namespaces are installed using different commands.
 
 So we decided to use [PEP420](https://www.python.org/dev/peps/pep-0420) namespaces from now on, since we will be working only on Python 3, and so all namespaces packages must follow this format.
 You can then omit or not the ```__init.py__``` as you wish, however, you will still need to add the `__init__.py` in the subpackages.
