@@ -10,7 +10,7 @@ So all code, documentation and changes must be done in Python 3.
 
 ## Namespaces
 
-In Python, Namespaces packages (nspkg) are mandatory to easily import packages via ```pip install``` , ```python install```, or ```conda install```.
+In Python, Namespaces packages (nspkg) are quite useful to easily import packages via ```pip install``` , ```python install```, or ```conda install```.
 They are divided in 3 types : 
 - pkg_ressources nspkg
 - pkgutil nspkg
