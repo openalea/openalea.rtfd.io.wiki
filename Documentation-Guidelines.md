@@ -2,12 +2,16 @@
 To get to explain how code works, we need to get some documentation in our code, and in this document, you have some of the rules we created for OpenAlea.
 
 ## Summary
-- [Sphinx theme](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines#sphinx-theme)
+- [Sphinx](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines#sphinx)
 - [Docstrings](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines#Docstrings)
 - [README file](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines#writing-the-readme-file)
 - [API documentation](https://github.com/openalea/openalea.rtfd.io/wiki/Documentation-Guidelines#api-documentation)
 
-## Sphinx theme
+## Sphinx
+
+Openalea uses [Sphinx](https://www.sphinx-doc.org/en/master/) to generate our documentation and [ReadTheDocs](https://readthedocs.org/) to build it and generate the [OpenAlea website](https://openalea.readthedocs.io/en/latest/).
+
+### Sphinx theme
 To stay in the same style as us, you need to work with the [Read the Docs Sphinx Theme](https://docs.conda.io/en/latest/miniconda.html).
 The theme can be installed like this : 
 
@@ -30,7 +34,7 @@ html_theme_options = {
 ### OpenAlea logo
 
 Download the OpenAlea logo and put it your ``_static`` directory and then write in your ``conf.py`` file
-
+You can find the official logo [here](https://openalea.readthedocs.io/en/latest/_static/openalea_web.svg).
 
 ```
 html_static_path = ['_static']
