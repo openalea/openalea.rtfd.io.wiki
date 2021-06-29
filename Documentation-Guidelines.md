@@ -42,11 +42,10 @@ html_logo = "_static/openalea_web.svg"
 ```
 
 ## Docstrings
-OpenAlea uses autodoc from Sphinx to compile automatically the documentation from docstrings, given that they are correctly formatted.
+Docstring are the fundamentals of explaining the code and what it does to people who want to either use or modify the code. OpenAlea uses autodoc from Sphinx to compile automatically the documentation from docstrings, and ReadTheDocs put them into the [OpenAlea website](https://openalea.readthedocs.io/en/latest/).
 
 ### Docstring style chart
 
-- You can see an example of documentation [here](wiki/Documentation-Examples)
 - Docstrings must be surrounded by triple quotes
 
 - Parameters must follow the following schema :
