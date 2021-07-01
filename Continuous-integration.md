@@ -7,12 +7,10 @@ You can find information about those in the links below.
 
 ## Travis CI : 
 
-Travis CI is done mainly in travis.yml files.
-You will need to create a file similar to this example : 
+Travis CI is done mainly in travis.yml files, with the help of some functions created in [Openalea/Travis-ci](https://github.com/openalea/travis-ci)
+You will need to create a file similar to this example (from [Openalea/Travis-ci](https://github.com/openalea/travis-ci) documentation) : 
 
 ```
-language: cpp
-
 os:
   - linux
   - osx
@@ -23,16 +21,12 @@ services:
   - docker
 
 env:
- - CONDA_RECIPE=conda
-   CONDA_VERSION=2
- - CONDA_RECIPE=conda
-   CONDA_VERSION=3
+  # Add here environment variables to control the Travis CI build
 
 install:
-  - git clone https://github.com/OpenAlea/travis-ci.git
+  - git clone https://github.com/OpenAlea/travis-ci.git travis-ci --depth=1
   - cd travis-ci
   - source install.sh
-  - conda config --prepend channels conda-forge
 
 before_script:
   - source before_script.sh
@@ -52,6 +46,8 @@ before_deploy:
 deploy:
   skip_cleanup: true
   provider: script
+  on:
+      all_branches: true
   script: bash deploy_script.sh
 
 after_deploy:
