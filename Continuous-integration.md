@@ -1,13 +1,15 @@
 # Continuous Integration
 
-Automated tests are done before any commit using [Travis](https://travis-ci.org/) and [Appveyor](https://www.appveyor.com/).
-You can find information about those in the links below.
-- [Travis CI documentation](https://docs.travis-ci.com/)
+In order for OpenAlea to work, we need to test the entire build each time a commit is done. To do that we use Continuous Integration (CI) tools : 
+
+- [Travis CI](https://docs.travis-ci.com/)
 - [Appveyor](https://www.appveyor.com/docs/)
+
+Those two will do automated tests before each commit, and inform us if something is not working.
 
 ## Travis CI : 
 
-Travis CI is done mainly in travis.yml files, with the help of some functions created in [Openalea/Travis-ci](https://github.com/openalea/travis-ci)
+Travis CI is done mainly in .travis.yml files, with the help of some functions created in [Openalea/Travis-ci](https://github.com/openalea/travis-ci).
 You will need to create a file similar to this example (from [Openalea/Travis-ci](https://github.com/openalea/travis-ci) documentation) : 
 
 ```
@@ -56,3 +58,10 @@ after_deploy:
 after_script:
   - source after_script.sh
 ```
+
+
+
+Travis will be useful to simulate the installation and build the tests automatically before doing a commit. One problem with TravisCI is that it won't work with Windows and MacOS build with a Python project. So we needed another tool for that, and we choose Appveyor.
+
+## Appveyor
+
