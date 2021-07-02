@@ -3,7 +3,8 @@
 You will find here the **recommended** way to install OpenAlea.
 
 ## Installing Conda
-In order to install OpenAlea, you will need Conda, a package manager. You will find information about installing it in the [Miniconda site](https://docs.conda.io/en/latest/miniconda.html).
+In order to install OpenAlea, you will need Conda, a package manager. You will find information about installing it in the [Miniconda site](https://docs.conda.io/en/latest/miniconda.html). 
+Miniconda is recomended as it is the minimal build for Conda. You will only install essential and no additional useless libraries.
 
 ## Installing OpenAlea
 
