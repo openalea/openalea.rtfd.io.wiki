@@ -65,3 +65,4 @@ Travis will be useful to simulate the installation and build the tests automatic
 
 ## Appveyor
 
+WIP
