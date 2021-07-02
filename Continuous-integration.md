@@ -2,8 +2,8 @@
 
 In order for OpenAlea to work, we need to test the entire build each time a commit is done. To do that we use Continuous Integration (CI) tools : 
 
-- [Travis CI](https://docs.travis-ci.com/)
-- [Appveyor](https://www.appveyor.com/docs/)
+- [Travis CI](https://docs.travis-ci.com/) to simulate tests for UNIX systems.
+- [Appveyor](https://www.appveyor.com/docs/) to simulate tests for MacOS and Windows systems.
 
 Those two will do automated tests before each commit, and inform us if something is not working.
 
