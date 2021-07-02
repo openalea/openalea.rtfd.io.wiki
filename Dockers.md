@@ -11,7 +11,7 @@ They are some recurring commands like :
 - FROM : First command in the file. Determine what the base image for the Docker is.
 - WORKDIR : set the directory where the program will run
 - RUN : run a command.
-- SHELL ["","",""] : run a bash command. Each different word in the command must be between two double quotes and each space is replaced with a comma.
+- SHELL [".",".","."] : run a bash command. Each different word in the command must be between two double quotes and each space is replaced with a comma.
 
 ## Jupyter Notebooks
 WIP
