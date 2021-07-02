@@ -65,4 +65,54 @@ Travis will be useful to simulate the installation and build the tests automatic
 
 ## Appveyor
 
-WIP
+Appveyor is the same as Travis : CI is done mainly in appveyor.yml files, with the help of some functions created in [Openalea/appveyor-ci](https://github.com/openalea/appveyor-ci).
+
+You will need to create a file similar to this example (from [Openalea/appveyor-ci](https://github.com/openalea/appveyor-ci) documentation), which is a branch from [StatisKit](https://github.com/StatisKit/appveyor-ci) :
+
+```
+platform:
+  - x86
+  - x64
+
+environment:
+  matrix:
+    # Add here environement variables to control the Travis CI build
+
+install:
+  - git clone https://github.com/OpenAlea/appveyor-ci.git appveyor-ci
+  - cd appveyor-ci
+  - call install.bat
+
+before_build:
+  - call before_build.bat
+
+build_script:
+  - call build_script.bat
+
+after_build:
+  - call after_build.bat
+
+deploy:
+  provider: Script
+  on:
+    branch: master
+
+before_deploy:
+  - call before_deploy.bat
+
+deploy_script:
+  - call deploy_script.bat
+
+after_deploy:
+  - call after_deploy.bat
+
+on_success:
+  - call on_success.bat
+
+
+on_failure:
+  - call on_failure.bat
+
+on_finish:
+  - call on_finish.bat
+``` 
