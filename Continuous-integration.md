@@ -65,7 +65,7 @@ Travis will be useful to simulate the installation and build the tests automatic
 
 ## Appveyor
 
-Appveyor is the same as Travis : CI is done mainly in appveyor.yml files, with the help of some functions created in [Openalea/appveyor-ci](https://github.com/openalea/appveyor-ci).
+Appveyor is the same as Travis-CI is done mainly in appveyor.yml files, with the help of some functions created in [Openalea/appveyor-ci](https://github.com/openalea/appveyor-ci).
 
 You will need to create a file similar to this example (from [Openalea/appveyor-ci](https://github.com/openalea/appveyor-ci) documentation), which is a branch from [StatisKit](https://github.com/StatisKit/appveyor-ci) :
 
