@@ -3,7 +3,7 @@
 [Docker](https://docs.docker.com/) is a platform which help to build images which can be used to run commands in separated environments called containers.
 
 To build a docker from a dockerfile in a path : ```docker build -t [NAME OF THE BUILD] [PATH OF DOCKERFILE]```.
-Then run it (we run it with open port for easy launch with jupyter) : ```$ docker run -it -p 8888:8888 [NAME OF THE BUILD]```
+Then run it : ```$ docker run -it -p 8888:8888 [NAME OF THE BUILD]```
 
 In OpenAlea, we use those container to create a blank environment to install OpenAlea and its dependencies, and we launch this container in a Jupyter Notebook.
 [Travis-CI](https://github.com/openalea/openalea.rtfd.io/wiki/Continuous-integration#travis-ci-) also uses dockers to do the tests in a different environment.
