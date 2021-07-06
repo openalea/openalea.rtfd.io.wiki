@@ -11,6 +11,8 @@ Welcome to the wiki of the OpenAlea documentation, creating access to [the websi
 ### Guidelines
 - [How to Document a Python Package](wiki/Documentation-Guidelines)
 - [Coding guidelines](wiki/coding-guidelines)
+
+## Docker and Jupyter
 - [Dockers](wiki/Dockers)
 
 ### Continuous integration
