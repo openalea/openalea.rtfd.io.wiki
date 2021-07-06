@@ -2,8 +2,13 @@
 
 [Docker](https://docs.docker.com/) is a platform which help to build images which can be used to run commands in separated environments called containers.
 
-To build a docker from a dockerfile in a path : ```docker build -t [NAME OF THE BUILD] [PATH OF DOCKERFILE]```.
-Then run it : ```$ docker run -it -p 8888:8888 [NAME OF THE BUILD]```
+To build a docker from a dockerfile in a path.
+
+```docker build -t [NAME OF THE BUILD] [PATH OF DOCKERFILE]```
+
+Then run it.
+
+```$ docker run -it -p 8888:8888 [NAME OF THE BUILD]```
 
 In OpenAlea, we use those container to create a blank environment to install OpenAlea and its dependencies, and we launch this container in a Jupyter Notebook.
 [Travis-CI](https://github.com/openalea/openalea.rtfd.io/wiki/Continuous-integration#travis-ci-) also uses dockers to do the tests in a different environment.
@@ -19,9 +24,15 @@ They are some recurring commands like :
 
 ## Jupyter Notebooks [WIP]
 
-To run a Jupyter notebook, you need to install Jupyter: 
+To run a Jupyter notebook, you need to install Jupyter
+
 ```$ conda install -c conda-forge jupyter``` or ```$ pip install jupyter```
-Then run a notebook with ```$ jupyter notebook```. You just need to paste the link in your browser.
+
+Then run a notebook with 
+
+```$ jupyter notebook```
+
+You will get a link that open the notebook in any browser.
 
 Jupyter Notebooks are a cluster of files, that we can share to others, modify, vizualize, comment ...
 They allow us to get to modify and vizualize the files inside the container created with Docker.
