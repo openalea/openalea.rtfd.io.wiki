@@ -3,6 +3,7 @@
 [Docker](https://docs.docker.com/) is a platform which help to build images which can be used to run commands in separated environments called containers.
 
 In OpenAlea, we use those container to create a blank environment to install OpenAlea and its dependencies, and we launch this container in a Jupyter Notebook.
+[Travis-CI](https://github.com/openalea/openalea.rtfd.io/wiki/Continuous-integration#travis-ci-) also uses dockers to do the tests in a different environment.
 
 ## Dockerfiles
 
@@ -14,7 +15,9 @@ They are some recurring commands like :
 - SHELL [".",".","."] : run a bash command. Each different word in the command must be between two double quotes and each space is replaced with a comma.
 
 ## Jupyter Notebooks
-WIP
+
+Jupyter Notebooks are a cluster of files, that we can share to others, modify, vizualize, comment ...
+They allow us to get to modify and vizualize the docker installation?
 
 ## Python 2
 
