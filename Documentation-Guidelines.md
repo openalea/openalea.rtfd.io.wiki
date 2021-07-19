@@ -37,6 +37,7 @@ Download the OpenAlea logo and put it your ``_static`` directory and then write 
 You can find the official logo [here](http://openalea.gforge.inria.fr/dokuwiki/doku.php?id=logos:logos).
 
 The recommended logo can be found [here](http://openalea.gforge.inria.fr/dokuwiki/lib/exe/fetch.php?cache=&media=logos:openalea_web.png) : 
+
 ![](http://openalea.gforge.inria.fr/dokuwiki/lib/exe/fetch.php?cache=&media=logos:openalea_web.png)
 
 ```
