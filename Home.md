@@ -13,7 +13,8 @@ Welcome to the wiki of the OpenAlea documentation, creating access to [the websi
 - [Coding guidelines](wiki/coding-guidelines)
 
 ### Docker and Jupyter
-- [Dockers](wiki/Dockers)
+- [Dockers](wiki/Docker)
+- [Python2 OpenAlea Docker image](Python2 Image)
 
 ### Continuous integration
 - [Setting up the continuous integration](wiki/Continuous-integration)
