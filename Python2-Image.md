@@ -1,8 +1,7 @@
 ## Summary
-- [What is the Python2 image]()
-- [Uses]()
-- [Import the image]()
-- [Dockerfile]()
+- [What is the Python2 image](wiki/Python2-Image#what-is-the-python2-docker-image-)
+- [Uses](wiki/Python2-Image#Uses)
+- [Import the image](How-to-import-the-image)
 
 ## What is the Python2 Docker image ?
 
@@ -12,7 +11,7 @@ This version lacks some functionalities of future versions and will not receive 
 
 A Python3 image will be available later on to do the same with Python3.
 
-## Uses 
+## Uses
 [WIP]
 
 Once imported, the Python2 OpenAlea image will allow you to run all OpenAlea functionnalities from your terminal. No further imports are required.
