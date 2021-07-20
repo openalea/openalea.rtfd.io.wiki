@@ -1,7 +1,7 @@
 ## Summary
-- [What is the Python2 image](wiki/Python2-Image#what-is-the-python2-docker-image-)
-- [Uses](wiki/Python2-Image#Uses)
-- [Import the image](wiki/Python2-Image#How-to-import-the-image)
+- [What is the Python2 image](https://github.com/openalea/openalea.rtfd.io/wiki/Python2-Image#what-is-the-python2-docker-image-)
+- [Uses](https://github.com/openalea/openalea.rtfd.io/wiki/Python2-Image#Uses)
+- [Import the image](https://github.com/openalea/openalea.rtfd.io/wiki/Python2-Image#How-to-import-the-image)
 
 ## What is the Python2 Docker image ?
 
