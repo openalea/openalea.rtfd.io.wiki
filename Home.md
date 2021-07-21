@@ -6,8 +6,8 @@ Welcome to the wiki of the OpenAlea documentation, creating access to [the websi
 - [How to install Openalea](wiki/Install)
 
 ### Guidelines
-- [How to Document a Python Package](wiki/Documentation-Guidelines)
-- [Namespaces](wiki/Namespaces)
+- [Document a Python Package](wiki/Documentation-Guidelines)
+- [Creating and using Namespaces](wiki/Namespaces)
 
 ### Docker Images
 - [Basics](wiki/Basics-about-Docker)
