@@ -58,6 +58,6 @@ A volume is a space in your computer that will not be deleted even if you exit o
 
 Once you launch the container, you can start Visualea.
 
-Then go in Package Manager/Add/Package and create a new package in the volume (inside the home/User001/volume directory if you followed the previous commands). We will name the package oa_package. 
+Then go in Package Manager/Add/Package and create a new package in the volume (inside the home/User001/volume directory if you followed the previous commands). We will name the package oa_package. The package will be added to the package panel.
 
-Then go in Window/Preferences/Package Manager. Click add WIP
+Each time you exit then launch the container, you will need to go in Window/Preferences/Package Manager, click add and select the Volume repository to make your package appear on the package panel. 
