@@ -1,6 +1,6 @@
 ## Summary
 - [What is the Python2 image](https://github.com/openalea/openalea.rtfd.io/wiki/Python2-Image#what-is-the-python2-docker-image-)
-- [Uses](https://github.com/openalea/openalea.rtfd.io/wiki/Python2-Image#Uses)
+- [Practical information](https://github.com/openalea/openalea.rtfd.io/wiki/Python2-Image#Uses)
 - [Import the image](https://github.com/openalea/openalea.rtfd.io/wiki/Python2-Image#How-to-import-the-image)
 
 ## What is the Python2 Docker image ?
@@ -10,11 +10,6 @@ With the Python3 update, most packages are currently moving into their Python3 v
 This version lacks some functionalities of future versions and will not receive any update, but you will be able to use it to quickly make old models work, or use OpenAlea while we are updating to Python3.
 
 A Python3 image will be available later on to do the same with Python3.
-
-## Uses
-[WIP]
-
-Once imported, the Python2 OpenAlea image will allow you to run all OpenAlea functionnalities from your terminal. No further imports are required.
 
 ## How to import the image
 
@@ -42,9 +37,7 @@ OpenAlea packages with [PPA](https://help.launchpad.net/Packaging/PPA) :
 
 APT Install : 
 - [Matplotlib](https://matplotlib.org/)
-- [Software Properties Common]()
+- Software Properties Common
 - [Xserver](https://www.x.org/releases/X11R7.7/doc/man/man1/Xserver.1.xhtml)
 - [Qt4](https://doc.qt.io/archives/qt-4.8/index.html)
-- [OpenCV](https://opencv.org/)
-
-You will access the container as a non root user named "MagicUser".
+- [OpenCV](https://docs.opencv.org/2.4/)
