@@ -2,9 +2,6 @@ Welcome to the wiki of the OpenAlea documentation, creating access to [the websi
 
 ## Summary
 
-### Contribute
-- [How to contribute](wiki/contribute)
-
 ### Install
 - [How to install Openalea](wiki/Install)
 
@@ -19,3 +16,6 @@ Welcome to the wiki of the OpenAlea documentation, creating access to [the websi
 
 ### Continuous integration
 - [Setting up the continuous integration](wiki/Continuous-integration)
+
+### Contribute
+- [How to contribute](wiki/contribute)
