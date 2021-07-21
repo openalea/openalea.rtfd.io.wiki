@@ -32,3 +32,19 @@ docker run -it --env QT_X11_NO_MITSHM=1 -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/t
 ```
 
 You can now input command in the image as if the command prompt were your Terminal with OpenAlea packages downloaded.
+
+## Practical information
+
+OpenAlea packages with [PPA](https://help.launchpad.net/Packaging/PPA) : 
+- [Openalea](https://launchpad.net/~christophe-pradal/+archive/ubuntu/openalea?field.series_filter=trusty)
+- [Vplants](https://launchpad.net/~christophe-pradal/+archive/ubuntu/vplants?field.series_filter=trusty)
+- [Alinea](https://launchpad.net/~christophe-pradal/+archive/ubuntu/visualea?field.series_filter=trusty)
+
+APT Install : 
+- [Matplotlib](https://matplotlib.org/)
+- [Software Properties Common]()
+- [Xserver](https://www.x.org/releases/X11R7.7/doc/man/man1/Xserver.1.xhtml)
+- [Qt4](https://doc.qt.io/archives/qt-4.8/index.html)
+- [OpenCV](https://opencv.org/)
+
+You will access the container as a non root user named "MagicUser".
