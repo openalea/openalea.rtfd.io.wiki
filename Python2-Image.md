@@ -62,5 +62,5 @@ Then go in Package Manager/Add/Package and create a new package in the volume (i
 
 Each time you exit then launch the container, you will need to go in Window/Preferences/Package Manager, click add and select the Volume repository to make your package appear on the package panel. 
 
-![Tutorial for creating a package with Visualea](./tuto_package_visualea.gif)
+![Tutorial for creating a package with Visualea](https://github.com/openalea/openalea.rtfd.io/blob/master/tuto_package_visualea.gif)
 
