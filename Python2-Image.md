@@ -48,8 +48,8 @@ You can now input command in the container as if the command prompt were your Te
 In order to create on your computer a directory that serve as a link between your computer and the container, you will need to create a Docker volume, then start a container with it :  
 
 ```
-docker volume create oa_volume
-docker run -it --env QT_X11_NO_MITSHM=1 -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -v oa_volume [image not yet online]
+docker volume create --name oa_volume
+docker run -it --env QT_X11_NO_MITSHM=1 -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -v oa_volume:/User001 [image not yet online]
 ```
 
 A volume is a space in your computer that will not be deleted even if you exit or delete the container. Any file outside of this directory will be deleted  upon exiting the container, so be careful.
