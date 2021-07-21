@@ -56,7 +56,11 @@ A volume is a space in your computer that will not be deleted even if you exit o
 
 ## How to use Visualea within the container
 
-Once you launch the container, you can start Visualea.
+Once you launch the container, you can start Visualea : 
+
+```
+visualea
+```
 
 Then go in Package Manager/Add/Package and create a new package in the volume (inside the home/User001/volume directory if you followed the previous commands). We will name the package oa_package. The package will be added to the package panel.
 
