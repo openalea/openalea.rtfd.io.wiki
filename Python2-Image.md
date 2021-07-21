@@ -49,7 +49,7 @@ In order to create on your computer a directory that serve as a link between you
 
 ```
 docker volume create --name oa_volume
-docker run -u 0 -it --env QT_X11_NO_MITSHM=1 -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -v oa_volume:/volume [image not yet online]
+docker run -u 0 -it --env QT_X11_NO_MITSHM=1 -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -v oa_volume:/home/User001/volume [image not yet online]
 ```
 
 A volume is a space in your computer that will not be deleted even if you exit or delete the container. Any file outside of this directory will be deleted  upon exiting the container, so be careful.
@@ -58,6 +58,6 @@ A volume is a space in your computer that will not be deleted even if you exit o
 
 Once you launch the container, you can start Visualea.
 
-Then go in Package Manager/Add/Package and create a new package in the volume (inside the home/oa_volume directory if you followed the previous commands). We will name the package oa_package. 
+Then go in Package Manager/Add/Package and create a new package in the volume (inside the home/User001/volume directory if you followed the previous commands). We will name the package oa_package. 
 
 Then go in Window/Preferences/Package Manager. Click add WIP
