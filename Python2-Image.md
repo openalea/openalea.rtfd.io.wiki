@@ -3,6 +3,20 @@
 - [Practical information](https://github.com/openalea/openalea.rtfd.io/wiki/Python2-Image#Uses)
 - [Import the image](https://github.com/openalea/openalea.rtfd.io/wiki/Python2-Image#How-to-import-the-image)
 
+## Practical information
+
+OpenAlea packages with [PPA](https://help.launchpad.net/Packaging/PPA) : 
+- [Openalea](https://launchpad.net/~christophe-pradal/+archive/ubuntu/openalea?field.series_filter=trusty)
+- [Vplants](https://launchpad.net/~christophe-pradal/+archive/ubuntu/vplants?field.series_filter=trusty)
+- [Alinea](https://launchpad.net/~christophe-pradal/+archive/ubuntu/visualea?field.series_filter=trusty)
+
+APT Install : 
+- [Matplotlib](https://matplotlib.org/)
+- Software Properties Common
+- [Xserver](https://www.x.org/releases/X11R7.7/doc/man/man1/Xserver.1.xhtml)
+- [Qt4](https://doc.qt.io/archives/qt-4.8/index.html)
+- [OpenCV](https://docs.opencv.org/2.4/)
+
 ## What is the Python2 Docker image ?
 
 With the Python3 update, most packages are currently moving into their Python3 version, and those in Python2 are no longer usable nor maintained. In order to get a stable legacy version of OpenAlea, we created this Docker image which contains all working modules at the times of Ubuntu 14.04 under Python2.
@@ -19,25 +33,22 @@ Before anything you will need Docker in your machine :
 pip install docker
 ```
 
-Then pull the image from [Docker Hub](https://hub.docker.com/) and start it : 
+Then pull the image from [Docker Hub](https://hub.docker.com/) and start a container : 
 
 ```
 docker pull [image not yet online]
 docker run -it --env QT_X11_NO_MITSHM=1 -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix [image not yet online]
 ```
 
-You can now input command in the image as if the command prompt were your Terminal with OpenAlea packages downloaded.
+You can now input command in the container as if the command prompt were your Terminal with OpenAlea packages downloaded.
 
-## Practical information
+## Setup a working directory
 
-OpenAlea packages with [PPA](https://help.launchpad.net/Packaging/PPA) : 
-- [Openalea](https://launchpad.net/~christophe-pradal/+archive/ubuntu/openalea?field.series_filter=trusty)
-- [Vplants](https://launchpad.net/~christophe-pradal/+archive/ubuntu/vplants?field.series_filter=trusty)
-- [Alinea](https://launchpad.net/~christophe-pradal/+archive/ubuntu/visualea?field.series_filter=trusty)
+In order to create on your computer a directory that serve as a link between your computer and the container, you will need to create a Docker volume, then start a container with it :  
 
-APT Install : 
-- [Matplotlib](https://matplotlib.org/)
-- Software Properties Common
-- [Xserver](https://www.x.org/releases/X11R7.7/doc/man/man1/Xserver.1.xhtml)
-- [Qt4](https://doc.qt.io/archives/qt-4.8/index.html)
-- [OpenCV](https://docs.opencv.org/2.4/)
+```
+docker volume create oa_volume
+docker run -it --env QT_X11_NO_MITSHM=1 -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -v oa_volume [image not yet online]
+```
+
+A volume is a space in your computer that will not be deleted even if you exit or delete the container. Any file outside of this directory will be deleted  upon exiting the container, so be careful.
