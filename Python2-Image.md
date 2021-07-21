@@ -2,6 +2,7 @@
 - [What is the Python2 image](https://github.com/openalea/openalea.rtfd.io/wiki/Python2-Image#what-is-the-python2-docker-image-)
 - [Practical information](https://github.com/openalea/openalea.rtfd.io/wiki/Python2-Image#Uses)
 - [Import the image](https://github.com/openalea/openalea.rtfd.io/wiki/Python2-Image#How-to-import-the-image)
+- [Setup a working directory](https://github.com/openalea/openalea.rtfd.io/wiki/Python2-Image#Setup-a-working-directory)
 
 ## Practical information
 
