@@ -38,7 +38,7 @@ Then pull the image from [Docker Hub](https://hub.docker.com/) and start a conta
 
 ```
 docker pull [image not yet online]
-docker run -it --env QT_X11_NO_MITSHM=1 -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix [image not yet online]
+docker run -u 0 -it --env QT_X11_NO_MITSHM=1 -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix [image not yet online]
 ```
 
 You can now input command in the container as if the command prompt were your Terminal with OpenAlea packages downloaded.
