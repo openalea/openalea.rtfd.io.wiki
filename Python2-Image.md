@@ -53,3 +53,11 @@ docker run -it --env QT_X11_NO_MITSHM=1 -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/t
 ```
 
 A volume is a space in your computer that will not be deleted even if you exit or delete the container. Any file outside of this directory will be deleted  upon exiting the container, so be careful.
+
+## How to use Visualea within the container
+
+Once you launch the container, you can start Visualea.
+
+Then go in Package Manager/Add/Package and create a new package in the volume (inside the home/oa_volume directory if you followed the previous commands). We will name the package oa_package. 
+
+Then go in Window/Preferences/Package Manager. Click add WIP
