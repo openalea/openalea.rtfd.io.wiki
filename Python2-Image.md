@@ -56,7 +56,7 @@ A volume is a space in your computer that will not be deleted even if you exit o
 
 ## How to use Visualea within the container
 
-Once you launch the container, you can start Visualea : 
+Once you launch the container, you can start Visualea in the container's shell :  
 
 ```
 visualea
