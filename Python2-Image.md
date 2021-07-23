@@ -39,8 +39,8 @@ pip install docker
 Then pull the image from [Docker Hub](https://hub.docker.com/) and start a container : 
 
 ```
-docker pull [image not yet online]
-docker run -u 0 -it --env QT_X11_NO_MITSHM=1 -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix [image not yet online]
+docker pull wilga/openalea_python2
+docker run -u 0 -it --env QT_X11_NO_MITSHM=1 -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix wilga/openalea_python2
 ```
 
 You can now input command in the container as if the command prompt were your Terminal with OpenAlea packages downloaded.
@@ -51,7 +51,7 @@ In order to create on your computer a directory that serve as a link between you
 
 ```
 docker volume create --name oa_volume
-docker run -u 0 -it --env QT_X11_NO_MITSHM=1 -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -v oa_volume:/home/User001/volume [image not yet online]
+docker run -u 0 -it --env QT_X11_NO_MITSHM=1 -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -v oa_volume:/home/User001/volume wilga/openalea_python2
 ```
 
 A volume is a space in your computer that will not be deleted even if you exit or delete the container. Any file outside of this directory will be deleted  upon exiting the container, so be careful.
