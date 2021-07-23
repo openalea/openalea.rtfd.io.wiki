@@ -1,3 +1,5 @@
+> **WARNING**: This image is only compatible with Linux systems. A Windows and Mac OS version may be available later on.
+
 ## Summary
 - [What is the Python2 image](https://github.com/openalea/openalea.rtfd.io/wiki/Python2-Image#what-is-the-python2-docker-image-)
 - [Practical information](https://github.com/openalea/openalea.rtfd.io/wiki/Python2-Image#Uses)
