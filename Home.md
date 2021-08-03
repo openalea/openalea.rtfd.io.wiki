@@ -17,5 +17,8 @@ Welcome to the wiki of the OpenAlea documentation, creating access to [the websi
 ### Continuous integration
 - [Setting up the continuous integration](wiki/Continuous-integration)
 
+### Upgrade from Python 2 and Qt4 to Python 3 and Qt5
+- [Convert your project](wiki/Python2to3)
+
 ### Contribute
 - [How to contribute](wiki/contribute)
