@@ -19,6 +19,7 @@ Welcome to the wiki of the OpenAlea documentation, creating access to [the websi
 
 ### Upgrade from Python 2 and Qt4 to Python 3 and Qt5
 - [Convert your project](wiki/Python2to3)
+- [Issues you may encounter while converting the code](wiki/Issues-while-converting)
 
 ### Contribute
 - [How to contribute](wiki/contribute)
