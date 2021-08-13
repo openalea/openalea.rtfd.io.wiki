@@ -34,11 +34,15 @@ html_theme_options = {
 ### OpenAlea logo
 
 Download the OpenAlea logo and put it your ``_static`` directory and then write in your ``conf.py`` file
-You can find the official logo [here](http://openalea.gforge.inria.fr/dokuwiki/doku.php?id=logos:logos).
+You can find the official logos [here](http://openalea.gforge.inria.fr/dokuwiki/doku.php?id=logos:logos).
 
-The recommended logo can be found [here](http://openalea.gforge.inria.fr/dokuwiki/lib/exe/fetch.php?cache=&media=logos:openalea_web.png) : 
+Among those, we recommend using this logo :
 
 ![](http://openalea.gforge.inria.fr/dokuwiki/lib/exe/fetch.php?cache=&media=logos:openalea_web.png)
+
+[Link to the logo](http://openalea.gforge.inria.fr/dokuwiki/lib/exe/fetch.php?cache=&media=logos:openalea_web.png)
+
+You will also need to execute those two lines of code : 
 
 ```
 html_static_path = ['_static']
