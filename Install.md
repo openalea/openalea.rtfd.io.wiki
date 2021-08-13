@@ -15,7 +15,7 @@ Firstly, you will need to create a [conda environment](https://conda.io/projects
 
 For example, if you want to install _MTG_, _core_ and _Caribu_ from OpenAlea : 
 
-    conda create -n openalea -c openalea -c anaconda openalea.lpy openalea.mtg alinea.caribu boost=1.66
+    conda create -n openalea -c openalea -c anaconda openalea.lpy openalea.mtg alinea.caribu
 
 Then you want to activate the environment : 
 
