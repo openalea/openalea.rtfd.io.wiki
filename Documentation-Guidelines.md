@@ -121,7 +121,7 @@ README files are generally using Markdown in our packages, and should contain th
     - Institute 
     - Status : what is is, which language it uses (e.g. : Python package)
     - License
-    - URL of the official website
+    - URL of the official website or official documentation
 - Description : What does the package do.
 - Installation : How to install the package from a shell.
 - Configuration : What do you need to install this package.
