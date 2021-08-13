@@ -126,6 +126,7 @@ README files are generally using Markdown in our packages, and should contain th
 - Installation : How to install the package from a shell.
 - Configuration : What do you need to install this package.
 - Usage : Short tutorial on how to use the module for a non-specialized audience
+- Sponsors
 - Contribution : link to [Git workflow](http://virtualplants.github.io/contribute/devel/git-workflow.html)
 
 
