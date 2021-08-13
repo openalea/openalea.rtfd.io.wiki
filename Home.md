@@ -1,6 +1,6 @@
-Welcome to the wiki of the OpenAlea documentation, creating access to [the website of OpenAlea](https://openalea.readthedocs.io/en/latest/) 
+Welcome to the wiki of the OpenAlea documentation, containing work yet to be uploaded in the [official website of OpenAlea](https://openalea.readthedocs.io/en/latest/) 
 
-## Summary
+Here is a list of all the information you can find here : 
 
 ### Install
 - [How to install Openalea](wiki/Install)
