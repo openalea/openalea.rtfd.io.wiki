@@ -6,7 +6,7 @@
 - [Import the image](https://github.com/openalea/openalea.rtfd.io/wiki/Python2-Image#How-to-import-the-image)
 - [Setup a working directory](https://github.com/openalea/openalea.rtfd.io/wiki/Python2-Image#Setup-a-working-directory)
 
-## Practical information
+## Packages installed via the docker
 
 OpenAlea packages with [PPA](https://help.launchpad.net/Packaging/PPA) : 
 - [Openalea](https://launchpad.net/~christophe-pradal/+archive/ubuntu/openalea?field.series_filter=trusty)
