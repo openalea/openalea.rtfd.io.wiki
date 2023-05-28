@@ -7,7 +7,7 @@ Here is a list of all the information you can find here :
 
 ### Guidelines
 - [Document a Python Package](wiki/Documentation-Guidelines)
-- [What are namespaces ?](wiki/Namespaces)
+- [Moving to Implicit Namespaces](wiki/Namespaces)
 
 ### Docker Images
 - [Basics](wiki/Basics-about-Docker)
