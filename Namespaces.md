@@ -36,3 +36,16 @@ openalea/
 Also, pkg_ressources and pkgutil namespaces are compatible with Python 2, and pkg_ressources is dependant on SetupTools to work.
 
 Currently, OpenAlea uses pkg_ressources nspkg. They were used back in Python 2, and now they can cause compatibility problems when different modules from the same namespaces are installed using different commands.
+
+### Updating setup.py
+```python
+from setuptools import setup, find_namespace_packages
+
+  setup(
+      name='alinea.caribu',
+      ...
+      packages=find_namespace_packages(where='src', include=['alinea', 'alinea.*'], exclude=[]),
+      ...
+  )
+
+```
