@@ -2,6 +2,7 @@
 
 * **Dates**: Thursday 15 june & Friday 16 june
 * **Place** Institut Agro, Chateau, salle 11/104, Montpellier
+* **Participants**: 21 participants from Montpellier (UMR AGAP Institute, LEPSE, AMAP, Aida and IPSIM), Bordeaux (EGFV), Clermont-Ferrand (GDEC), Lusignan (P3F)  
 
 ![workshop_openAlea23](https://github.com/openalea/openalea.rtfd.io/assets/1121866/94a2ca8e-12f8-4512-aab7-bbd541c954de)
 
