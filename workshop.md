@@ -18,6 +18,16 @@
 * Palm Studio : how to benefit from OpenAlea? - Rémi Vézy (UMR AMAP)
 * Round Table "What services OpenAlea can provide to the community? "
 
+### 16 June
+* Phenotyping Plants Structure and Development- Romain Fernandez (UMR AGAP Institut)
+* Plant Structure Analysis - Jean-Baptiste Durand (UMR AMAP)
+* Genotypic variability of architecture in grapevine :  Consequences on leaf temperature - Mathilde Milan (UMR LEPSE)
+* Hydroroot: a FSPM for assessing water and solute transport parameters - Fabrice Bauget (UMR IPSIM)
+* GrapeInSilico - Stathis Delivioras (UMR LEPSE)
+* Round Table "OpenAlea Governance"
+
+
+
 
 
 
