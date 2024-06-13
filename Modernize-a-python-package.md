@@ -4,6 +4,8 @@ Inspired from [this article](https://packaging.python.org/en/latest/guides/moder
 
 ### Recommended Structure
 
+
+```
 project/
 ├── .github/
 │ └── workflows/
@@ -18,3 +20,33 @@ project/
 ├── LICENSE
 ├── README.md
 ├── pyproject.toml
+```
+
+## 2. Configuration with [`pyproject.toml`](https://packaging.python.org/en/latest/guides/writing-pyproject-toml/)
+
+### Basic Configuration
+```toml
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "your_project"
+version = "0.1.0"
+description = "A brief description of your project"
+readme = "README.md"
+authors = [{ name = "Your Name", email = "your.email@example.com" }]
+license = { text = "CeCILL" }
+keywords = ["example", "project"]
+requires-python = ">=3.8"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = true
+```
+## 3. Documentation
+
+### Writing Documentation
+
+Ensure comprehensive and accessible documentation. Use [Sphinx](https://www.sphinx-doc.org/en/master/) and host on [ReadTheDocs](https://readthedocs.org/dashboard/).
