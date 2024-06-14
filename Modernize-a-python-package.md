@@ -60,4 +60,14 @@ Use `pytest` to write and run tests. Place test files in the `tests/` directory.
 
 Set up [Continous Integration](https://github.com/openalea/openalea.rtfd.io/wiki/Continuous-integration)
 
+## 6. Checklist
+
+To ensure quality of your package, please use this checklist:
+
+- [ ] **Project Structure**: Organize code, documentation, and tests.
+- [ ] **Configuration**: Use `pyproject.toml` for build and project metadata.
+- [ ] **Dependencies**: Clearly define necessary and optional dependencies.
+- [ ] **Documentation**: Write and maintain comprehensive documentation.
+- [ ] **Testing**: Implement tests using `pytest`.
+- [ ] **Continuous Integration**: Set up CI pipelines (e.g., GitHub Actions).
 
