@@ -56,5 +56,8 @@ Ensure comprehensive and accessible documentation. Use [Sphinx](https://www.sphi
 ### Writing Tests
 Use `pytest` to write and run tests. Place test files in the `tests/` directory.
 
+## 5. Continuous Integration
+
+
 
 
