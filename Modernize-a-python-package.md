@@ -50,3 +50,11 @@ namespaces = true
 ### Writing Documentation
 
 Ensure comprehensive and accessible documentation. Use [Sphinx](https://www.sphinx-doc.org/en/master/) and host on [ReadTheDocs](https://readthedocs.org/dashboard/).
+
+## 4. Testing
+
+### Writing Tests
+Use `pytest` to write and run tests. Place test files in the `tests/` directory.
+
+
+
