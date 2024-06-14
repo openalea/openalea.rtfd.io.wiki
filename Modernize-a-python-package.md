@@ -58,6 +58,6 @@ Use `pytest` to write and run tests. Place test files in the `tests/` directory.
 
 ## 5. Continuous Integration
 
-
+Set up [Continous Integration](https://github.com/openalea/openalea.rtfd.io/wiki/Continuous-integration)
 
 
