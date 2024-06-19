@@ -45,16 +45,22 @@ dependencies = []
 where = ["src"]
 namespaces = true
 ```
+
+**TODO** : Link to the namespace wiki page
 ## 3. Documentation
 
 ### Writing Documentation
 
 Ensure comprehensive and accessible documentation. Use [Sphinx](https://www.sphinx-doc.org/en/master/) and host on [ReadTheDocs](https://readthedocs.org/dashboard/).
 
+**TODO** : link (or update) to the doc page for OpenAlea (configuration, logo, configuration file for rtfd with conda, ...). Add examples.
+
 ## 4. Testing
 
 ### Writing Tests
-Use `pytest` to write and run tests. Place test files in the `tests/` directory.
+Use `pytest` to write and run tests. Place test files in the `test/` directory.
+
+**TODO** : Link to a specific wiki page about simple to complex test examples
 
 ## 5. Continuous Integration
 
