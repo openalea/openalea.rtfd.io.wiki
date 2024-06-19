@@ -9,12 +9,12 @@ Inspired from [this article](https://packaging.python.org/en/latest/guides/moder
 project/
 ├── .github/
 │ └── workflows/
-├── docs/
+├── doc/
 ├── src/
 │ └── project/
 │ ├── init.py
 │ └── main.py
-├── tests/
+├── test/
 │ └── test_main.py
 ├── .gitignore
 ├── LICENSE
