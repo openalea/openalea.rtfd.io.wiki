@@ -4,6 +4,24 @@
 
 Transitioning from `setup.py` to `pyproject.toml` simplifies and modernizes Python package management. This guide helps you make the switch and addresses related questions.
 
+## Pros and Cons of Switching from `setup.py` to `pyproject.toml`
+
+### Pros
+1. **Standardization**: `pyproject.toml` follows PEP 518, promoting a standardized project configuration.
+2. **Simplified Configuration**: Consolidates build system requirements and project metadata in a single file.
+3. **Tool Compatibility**: Enhanced support for modern Python tools like Poetry and Flit.
+4. **Future-Proof**: Aligns with the future direction of Python packaging.
+
+### Cons
+1. **Learning Curve**: Requires learning the TOML format and new configuration syntax.
+2. **Limited Features**: Some advanced build steps may still require `setup.py`.
+3. **Tooling Maturity**: Some tools may not fully support `pyproject.toml` yet.
+4. **Backward Compatibility**: Older environments and tools may not recognize `pyproject.toml`.
+
+### Conclusion
+Switching to `pyproject.toml` offers many advantages, but consider your project's specific needs and the current ecosystem support before making the change.
+
+
 ### Example Conversion
 (Ajouter un exemple de conversion d'un projet OpenAlea)
 
