@@ -2,117 +2,64 @@
 
 In order for OpenAlea to work, we need to test the entire build each time a commit is done. To do that we use Continuous Integration (CI) tools : 
 
-- [Travis CI](https://docs.travis-ci.com/) to simulate tests for UNIX systems.
-- [Appveyor](https://www.appveyor.com/docs/) to simulate tests for MacOS and Windows systems.
+- **[GitHub Actions](https://github.com/features/actions)** for automated tests on UNIX, MacOS, and Windows systems.
 
-Those two will do automated tests before each commit, and inform us if something is not working.
+These tools will do automated tests before each commit, and inform us if something is not working.
 
-## Travis CI : 
+## GitHub Actions:
 
-Travis CI is done mainly in .travis.yml files, with the help of some functions created in [Openalea/Travis-ci](https://github.com/openalea/travis-ci).
-You will need to create a file similar to this example (from [Openalea/Travis-ci](https://github.com/openalea/travis-ci) documentation) : 
+GitHub Actions allows for CI/CD directly from your GitHub repository. Below is an example configuration file for setting up CI with GitHub Actions, specifically using conda to manage dependencies and build packages.
 
-```
-os:
-  - linux
-  - osx
+You can find the github action we use for our packages [here](https://github.com/openalea/github-action-conda-build/blob/main/.github/workflows/conda-package-build.yml):
 
-sudo: required
+## Example GitHub Actions Configuration
 
-services:
-  - docker
+Here’s an example configuration file for setting up CI with GitHub Actions, specifically using conda to manage dependencies and build packages.
 
-env:
-  # Add here environment variables to control the Travis CI build
+### Example `.github/workflows/conda-package-build.yml`
 
-install:
-  - git clone https://github.com/OpenAlea/travis-ci.git travis-ci --depth=1
-  - cd travis-ci
-  - source install.sh
+```yaml
+name: Conda Package Build
 
-before_script:
-  - source before_script.sh
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
 
-script:
-  - source script.sh
+jobs:
+  build:
+    runs-on: ubuntu-latest
 
-after_success:
-  - source after_success.sh
+    strategy:
+      matrix:
+        python-version: [3.7, 3.8, 3.9, 3.10]
 
-after_failure:
-  - source after_failure.sh
+    steps:
+    - uses: actions/checkout@v2
 
-before_deploy:
-  - source before_deploy.sh
+    - name: Set up Python ${{ matrix.python-version }}
+      uses: actions/setup-python@v2
+      with:
+        python-version: ${{ matrix.python-version }}
 
-deploy:
-  skip_cleanup: true
-  provider: script
-  on:
-      all_branches: true
-  script: bash deploy_script.sh
+    - name: Install conda
+      uses: conda-incubator/setup-miniconda@v2
+      with:
+        auto-update-conda: true
+        activate-environment: test
+        python-version: ${{ matrix.python-version }}
+        environment-file: environment.yml
+        cache-builds: true
 
-after_deploy:
-  - source after_deploy.sh
+    - name: Build the package
+      run: |
+        conda install conda-build
+        conda build .
 
-after_script:
-  - source after_script.sh
-```
-
-
-
-Travis will be useful to simulate the installation and build the tests automatically before doing a commit. One problem with TravisCI is that it won't work with Windows and MacOS build with a Python project. So we needed another tool for that, and we choose Appveyor.
-
-## Appveyor
-
-Appveyor is the same as Travis-CI is done mainly in appveyor.yml files, with the help of some functions created in [Openalea/appveyor-ci](https://github.com/openalea/appveyor-ci).
-
-You will need to create a file similar to this example (from [Openalea/appveyor-ci](https://github.com/openalea/appveyor-ci) documentation), which is a branch from [StatisKit](https://github.com/StatisKit/appveyor-ci) :
-
-```
-platform:
-  - x86
-  - x64
-
-environment:
-  matrix:
-    # Add here environement variables to control the Travis CI build
-
-install:
-  - git clone https://github.com/OpenAlea/appveyor-ci.git appveyor-ci
-  - cd appveyor-ci
-  - call install.bat
-
-before_build:
-  - call before_build.bat
-
-build_script:
-  - call build_script.bat
-
-after_build:
-  - call after_build.bat
-
-deploy:
-  provider: Script
-  on:
-    branch: master
-
-before_deploy:
-  - call before_deploy.bat
-
-deploy_script:
-  - call deploy_script.bat
-
-after_deploy:
-  - call after_deploy.bat
-
-on_success:
-  - call on_success.bat
-
-
-on_failure:
-  - call on_failure.bat
-
-on_finish:
-  - call on_finish.bat
-``` 
+    - name: Test the package
+      run: |
+        conda install --use-local openalea.mtg
+        pytest
