@@ -57,9 +57,13 @@ Ensure comprehensive and accessible documentation. Use [Sphinx](https://www.sphi
 
 ### Sphinx Configuration
 
+
+
 #### `conf.py` for Sphinx
 ```python
 # conf.py
+
+The `conf.py` file is essential for setting up Sphinx to build your project's documentation. It defines the structure, theme, and extensions of your docs, ensuring consistency across builds.
 
 # -- Project information -----------------------------------------------------
 project = 'OpenAlea'
