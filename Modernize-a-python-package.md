@@ -122,13 +122,21 @@ build:
   tools:
     python: "3.10"
 
-# Build documentation in the "docs/" directory with Sphinx
+# Build documentation in the "doc/" directory with Sphinx
 sphinx:
-  configuration: docs/conf.py
+  configuration: doc/conf.py
 
 conda:
   environment: docs/environment.yml
 ```
+
+### Publishing docs locally for Testing
+
+# Install Sphinx
+pip install sphinx
+
+# Build Docs
+sphinx-build -b html docs/ doc/_build/html
 
 ## 4. Testing
 
