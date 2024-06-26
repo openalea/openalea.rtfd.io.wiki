@@ -130,12 +130,12 @@ conda:
   environment: docs/environment.yml
 ```
 
-### Publishing docs locally for Testing
+## Publishing docs locally for Testing
 
-# Install Sphinx
+### Install Sphinx
 pip install sphinx
 
-# Build Docs
+### Build Docs
 sphinx-build -b html docs/ doc/_build/html
 
 ## 4. Testing
