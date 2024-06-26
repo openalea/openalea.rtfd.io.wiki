@@ -143,7 +143,22 @@ sphinx-build -b html docs/ doc/_build/html
 ### Writing Tests
 Use `pytest` to write and run tests. Place test files in the `test/` directory.
 
-**TODO** : Link to a specific wiki page about simple to complex test examples
+### Running Tests Locally
+To run all tests locally:
+```bash
+pytest
+```
+
+
+To run a specific test file:
+`pytest test/test_main.py`
+
+In the CI/CD file you can setup this part:
+```
+    - name: Run tests
+      run: |
+        pytest
+```
 
 ## 5. Continuous Integration
 
