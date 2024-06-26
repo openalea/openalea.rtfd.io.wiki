@@ -102,6 +102,30 @@ html_static_path = ['_static']
 html_logo = "_static/openalea_web.svg"
 ```
 
+#### `.readthedocs.yml`
+A `.readthedocs.yml` file is essential for configuring ReadTheDocs to build and host your Sphinx documentation automatically. This file specifies the environment and build settings for your documentation.
+
+```yaml
+# Read the Docs configuration file for Sphinx projects
+# See https://docs.readthedocs.io/en/stable/config-file/v2.html for details
+
+# Required
+version: 2
+
+# Set the OS, Python version, and other tools you might need
+build:
+  os: ubuntu-22.04
+  tools:
+    python: "3.10"
+
+# Build documentation in the "docs/" directory with Sphinx
+sphinx:
+  configuration: docs/conf.py
+
+conda:
+  environment: docs/environment.yml
+```
+
 ## 4. Testing
 
 ### Writing Tests
