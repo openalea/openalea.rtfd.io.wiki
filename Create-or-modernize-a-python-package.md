@@ -22,7 +22,7 @@ project/
 ├── pyproject.toml
 ```
 
-You can use this [.gitignore](/.gitignore)
+You can use this [.gitignore](https://github.com/openalea/openalea.rtfd.io/wiki/.gitignore)
 
 ## 2. Configuration with [`pyproject.toml`](https://packaging.python.org/en/latest/guides/writing-pyproject-toml/)
 
