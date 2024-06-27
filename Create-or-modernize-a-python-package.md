@@ -22,7 +22,7 @@ project/
 ├── pyproject.toml
 ```
 
-You can find a [.gitignore example](wiki/.gitignore)
+You can use this [.gitignore](wiki/.gitignore)
 
 ## 2. Configuration with [`pyproject.toml`](https://packaging.python.org/en/latest/guides/writing-pyproject-toml/)
 
