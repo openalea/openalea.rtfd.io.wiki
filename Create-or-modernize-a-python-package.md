@@ -22,6 +22,8 @@ project/
 ├── pyproject.toml
 ```
 
+You can find a [.gitignore example](wiki/.gitignore)
+
 ## 2. Configuration with [`pyproject.toml`](https://packaging.python.org/en/latest/guides/writing-pyproject-toml/)
 
 Transitioning from `setup.py` to `pyproject.toml` simplifies and modernizes Python package management.
