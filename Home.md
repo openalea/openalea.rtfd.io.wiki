@@ -9,6 +9,7 @@ Here is a list of all the information you can find here :
 - [How to install Openalea](wiki/Install)
 
 ### Guidelines
+- [Create or Modernize a python package](wiki/Guidelines-to-create-modernize-a-python-package)
 - [Document a Python Package](wiki/Documentation-Guidelines)
 - [Moving to Implicit Namespaces](wiki/Namespaces)
 
