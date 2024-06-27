@@ -175,16 +175,16 @@ sphinx:
   configuration: doc/conf.py
 
 conda:
-  environment: docs/environment.yml
+  environment: doc/environment.yml
 ```
 
-### Publishing docs locally for Testing
+### Publishing doc locally for Testing
 
 #### Install Sphinx
 pip install sphinx
 
 #### Build Docs
-sphinx-build -b html docs/ doc/_build/html
+sphinx-build -b html doc/ doc/_build/html
 
 ## 4. Testing
 
