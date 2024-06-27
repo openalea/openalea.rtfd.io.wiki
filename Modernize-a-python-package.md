@@ -90,7 +90,9 @@ where = ["src"]
 namespaces = true
 ```
 
+**TODO - URGENT**: Explain Entrypoint (Wralea)
 **TODO** : Improve the [Namespaces Wiki Page](https://github.com/openalea/openalea.rtfd.io/wiki/Namespaces)
+
 ## 3. Documentation
 
 ### Writing Documentation
