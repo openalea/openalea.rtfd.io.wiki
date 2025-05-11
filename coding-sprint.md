@@ -1,5 +1,7 @@
+
 ### May 12, 2025
 **15th Coding Sprint**
+
 OpenAlea Release
 
 Short presentation
@@ -19,7 +21,7 @@ Short presentation
   - use [VersionClimber](https://versionclimber.readthedocs.io) to make a set of examples reproducible 
 
 
- 
+ --------
 
 ### May 5, 2025
 **14th Coding Sprint**
