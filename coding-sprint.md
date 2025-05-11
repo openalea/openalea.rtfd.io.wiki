@@ -3,21 +3,25 @@ OpenAlea Release
 - 
 
 ### May 5, 2025
-14th Coding Sprint
+**14th Coding Sprint**
+
 github project strategy for the next release
+
 see [OpenAlea Release Project](https://github.com/orgs/openalea/projects/9)
 
 ### April 28, 2025
-13th Coding Sprint
+**13th Coding Sprint**
 
 light model, next release
 
 ### April 14, 2025
-12th Coding Sprint
+**12th Coding Sprint**
+
 [continuous integration](https://github.com/openalea/github-action-conda-build)
 
 ### April 7, 2025
-11th Coding Sprint
+**11th Coding Sprint**
+
 * [python guidelines](https://openalea.readthedocs.io/en/latest/development/guidelines.html)
 * light and sky models (astk et
 caribiu)
