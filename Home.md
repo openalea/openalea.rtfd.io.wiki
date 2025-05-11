@@ -6,7 +6,7 @@ Here is a list of all the information you can find here :
 - [Latest Workshop June 2023](wiki/workshop)
 
 ### Coding sprints
-- [Past coding sprints](wiki/coding-sprint)
+- [Weekly Coding sprints](wiki/coding-sprint)
 
 ### Install
 - [How to install Openalea](wiki/Install)
