@@ -17,7 +17,7 @@ Short presentation
 * **shared_data** : remove openalea.deploy
   - we need to change API to access data and move data to package
   - see openalea.mtg
-* Reproducibility of the Release
+* **Reproducibility** of the Release
   - use [VersionClimber](https://versionclimber.readthedocs.io) to make a set of examples reproducible 
 
 
