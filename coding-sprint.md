@@ -1,6 +1,25 @@
 ### May 12, 2025
+**15th Coding Sprint**
 OpenAlea Release
-- 
+
+Short presentation
+[@pradal](https://github.com/pradal) : Thoughts about the release
+* **package version** : GH action fail with test due to version not set
+
+  - Choose a version schema
+
+* **oawidgets** do not plot MTG correctly
+
+  - need to geenrate IFrame by writing a file mtg.html
+  - but several notebooks will generate several times the same file.
+* **shared_data** : remove openalea.deploy
+  - we need to change API to access data and move data to package
+  - see openalea.mtg
+* Reproducibility of the Release
+  - use [VersionClimber](https://versionclimber.readthedocs.io) to make a set of examples reproducible 
+
+
+ 
 
 ### May 5, 2025
 **14th Coding Sprint**
