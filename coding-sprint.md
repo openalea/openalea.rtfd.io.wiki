@@ -20,7 +20,23 @@ Short presentation
 * **Reproducibility** of the Release
   - use [VersionClimber](https://versionclimber.readthedocs.io) to make a set of examples reproducible 
 
-
+#### Minutes
+- @baugetfa
+    - openalea.mtg and openalea.core
+    - move pkg_resources to importlib
+    - TODO : openalea.components and openalea.visualea
+- @thomasarsouze
+    - org Zulip with sponsorship asking
+    - need to be cited on the website
+    - PyArchimed : JPyPe 
+      - use jar archimed and access to the classes
+      - to build it and use it: use **devcontainer** and pixie
+    - Github CI : upload in latest/dev when PR are merged on main
+      - use one version of Python to upload 
+- [@AurelienBesnier](https://github.com/AurelienBesnier/)
+    - .github: issue template : provide an issue shared by the projects
+    - **PlantConvert** : openalea-incubator
+    - move openalea-incubator to openalea
  --------
 
 ### May 5, 2025
