@@ -33,10 +33,11 @@ Short presentation
       - to build it and use it: use **devcontainer** and pixie
     - Github CI : upload in latest/dev when PR are merged on main
       - use one version of Python to upload 
-- [@AurelienBesnier](https://github.com/AurelienBesnier/)
-    - .github: issue template : provide an issue shared by the projects
-    - **PlantConvert** : openalea-incubator
-    - move openalea-incubator to openalea
+- [@christian34](https://github.com/christian34)
+    - openalea.phenomenal : conda-forge-pinning - use it from conda-forge
+        - modify the github action
+        - TODO : add this as a guideline
+- [@orianebro](https://github.com/orianebro)
  --------
 
 ### May 5, 2025
