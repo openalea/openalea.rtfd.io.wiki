@@ -1,3 +1,7 @@
+### May 19, 2025
+**16th Coding Sprint**
+- Structure Analysis conda-build
+- Git initiation to an internship master student with https://github.com/PalmStudio/XPalm_calibration
 
 ### May 12, 2025
 **15th Coding Sprint**
