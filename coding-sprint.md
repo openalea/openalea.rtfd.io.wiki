@@ -1,3 +1,7 @@
+### May 26, 2025
+**17th Coding Sprint**
+- CI rules to manage two branches of conda: openalea3:main and openalea3:latest
+
 ### May 19, 2025
 **16th Coding Sprint**
 - Structure Analysis conda-build
