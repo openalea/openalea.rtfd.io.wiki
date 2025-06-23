@@ -1,3 +1,12 @@
+### June 23, 2025
+**19th Coding Sprint**
+- release candidate: which projects, what are the milestones
+- CI: management of several labels with conda
+
+### June 2, 2025
+**18th Coding Sprint**
+- visio with Lusignan researchers to discuss about which of their project would be in the new release
+
 ### May 26, 2025
 **17th Coding Sprint**
 - CI rules to manage two branches of conda: openalea3:main and openalea3:latest
