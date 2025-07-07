@@ -1,3 +1,14 @@
+### July 7, 2025
+**21th Coding Sprint**
+- Progress review on the release
+    - Conda packages on compiled cpackages (Caribu, RATP, PlantGL)
+    - Working on Linux, Windows and Mac
+    - CI has been upgraded to more sophisticated workflow : Management of a release candidate
+- Next Steps
+    - Release the OpenAlea Python Package stack 
+    - Documentations and Tutorials need to be updated
+
+
 ### June 23, 2025
 **19th Coding Sprint**
 - release candidate: which projects, what are the milestones
