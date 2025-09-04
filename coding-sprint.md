@@ -1,3 +1,12 @@
+### September 1, 2025
+**22d Coding Sprint**
+- Review on changes since last coding sprint
+    - release of pkg on openalea3/label/dev with py 3.12: plantgl, lpy, pyqglviewer, mtg, ratp, etc. 
+    - plantgl, lpy, pyqglviewer passing CI with 3.13
+    - new tuto in the doc dev guidelines [How to create a new OpenAlea package from existing code](https://openalea.readthedocs.io/en/latest/development/using_cookiecutter.html#how-to-create-a-new-openalea-package-from-existing-codel)
+    - and few other things
+- assignation of some repo
+
 ### July 7, 2025
 **21th Coding Sprint**
 - Progress review on the release
