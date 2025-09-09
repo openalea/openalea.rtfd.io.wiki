@@ -1,3 +1,7 @@
+### September 8, 2025
+**23d Coding Sprint**
+- organization of the next OpenAlea workshop September 15-17 2025
+
 ### September 1, 2025
 **22d Coding Sprint**
 - Review on changes since last coding sprint
