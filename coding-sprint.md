@@ -1,3 +1,9 @@
+### September 29, 2025
+**24th Coding Sprint**
+- discussion about some package like Caribu that has compiled lib, but also a large part in pure python. Mostly the compiled libs do not change a lot. So what would be the correct strategy to not recompiled every thing when only changing python code, for read the doc for example. 2 packages, probably not, may be a specific pyproject.toml
+- package release must be done by bloc, for instance PyQglviewer-plantgl-Lpy-Plantscan3d should be release together.
+- next coding sprint plan to check documentation by pair. 
+
 ### September 8, 2025
 **23d Coding Sprint**
 - organization of the next OpenAlea workshop September 15-17 2025
