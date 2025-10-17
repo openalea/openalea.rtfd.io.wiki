@@ -1,3 +1,8 @@
+### October 6, 2025
+**25th Coding Sprint**
+- work on CI for compiled project with `scikit-build-core`, e.g. **StructureAnalysis**.
+- work on PyRATP developer mode on windows, difficulties because `pip install -e .` does not work with meson.
+
 ### September 29, 2025
 **24th Coding Sprint**
 - discussion about some package like Caribu that has compiled lib, but also a large part in pure python. Mostly the compiled libs do not change a lot. So what would be the correct strategy to not recompiled every thing when only changing python code, for read the doc for example. 2 packages, probably not, may be a specific pyproject.toml
