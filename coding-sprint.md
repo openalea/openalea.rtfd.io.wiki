@@ -1,3 +1,12 @@
+### October 27, 2025
+**27th Coding Sprint**
+- work on CI for compiled project with `scikit-build-core`, e.g. **StructureAnalysis**.
+- bug correction on `openalea.lpy` not compiling with windows-latest because of **UTF-8**, that was accent in `pyproject.toml` but also from `pqglviewer`
+
+### October 13, 2025
+**26th Coding Sprint**
+- TO DO for the release 2025
+
 ### October 6, 2025
 **25th Coding Sprint**
 - work on CI for compiled project with `scikit-build-core`, e.g. **StructureAnalysis**.
