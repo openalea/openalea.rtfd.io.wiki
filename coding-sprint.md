@@ -1,3 +1,8 @@
+### November 03, 2025
+**28th Coding Sprint**
+- **StructureAnalysis** in 2 packages
+- `openalea.lpy`: script lpy not in the correct palce in the conda pckg, i.e. `bin/lpy`, fixed by using in `pyproject.toml` `[project.scripts]` instead of `[project.entry-points."gui_scripts"]`.
+
 ### October 27, 2025
 **27th Coding Sprint**
 - work on CI for compiled project with `scikit-build-core`, e.g. **StructureAnalysis**.
