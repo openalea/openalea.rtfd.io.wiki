@@ -8,6 +8,9 @@ Here is a list of all the information you can find here :
 ### Coding sprints
 - [Weekly Coding sprints](wiki/coding-sprint)
 
+### Knowledge Base
+- [KB4dev](wiki/kb4dev)
+
 ### Install
 - [How to install Openalea](wiki/Install)
 
