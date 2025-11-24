@@ -1,3 +1,12 @@
+### November 24, 2025
+**30th Coding Sprint**
+- caribu not compiling 
+- test install N1 package 
+
+### November 17, 2025
+**29th Coding Sprint**
+- PyRATP in static
+
 ### November 03, 2025
 **28th Coding Sprint**
 - **StructureAnalysis** in 2 packages
