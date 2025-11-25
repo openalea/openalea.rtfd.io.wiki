@@ -2,6 +2,7 @@
 **30th Coding Sprint**
 - caribu not compiling 
 - test install N1 package 
+- Compile Stat_tool & Structure-Analysis
 
 ### November 17, 2025
 **29th Coding Sprint**
