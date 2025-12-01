@@ -1,3 +1,9 @@
+### December 01, 2025
+**31th Coding Sprint**
+- test pre-tag CI on pyqglviewer
+- test if files in `openalea.my_pkg.data` are unzipped when using `init.py` in `src/openalea/my_pkg/data` and they are.
+- Compile Stat_tool & Structure-Analysis
+
 ### November 24, 2025
 **30th Coding Sprint**
 - caribu not compiling 
