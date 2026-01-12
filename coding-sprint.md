@@ -1,3 +1,9 @@
+### January 01, 2025
+**32th Coding Sprint**
+- pre-tag CI on Adel, Wheatfspm, rsml
+- doxygen with stat_tool
+- doc python with stat_tool
+
 ### December 01, 2025
 **31th Coding Sprint**
 - test pre-tag CI on pyqglviewer
