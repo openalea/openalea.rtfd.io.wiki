@@ -1,4 +1,10 @@
-### January 01, 2025
+### January 19, 2025
+**33rd Coding Sprint**
+- release 2025 openalea meta,management of version pririty over channel priority [adding option channel priority](https://github.com/openalea/action-build-publish-anaconda/issues/89)
+- working on CI to decide how to test packages before passing from rc to main when there are downward packages on main
+
+
+### January 12, 2025
 **32th Coding Sprint**
 - pre-tag CI on Adel, Wheatfspm, rsml
 - doxygen with stat_tool
