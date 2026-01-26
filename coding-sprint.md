@@ -1,4 +1,4 @@
-### January 19, 2026
+### January 26, 2026
 **34th Coding Sprint**
 - Release 2025: `openalea.rsml`, `openalea.caribu`, `openalea.hydroroot`, `openalea.astk`, `openalea.ratp`
 
