@@ -1,10 +1,14 @@
-### January 19, 2025
+### January 19, 2026
+**34th Coding Sprint**
+- Release 2025: `openalea.rsml`, `openalea.caribu`, `openalea.hydroroot`, `openalea.astk`
+
+### January 19, 2026
 **33rd Coding Sprint**
 - release 2025 openalea meta,management of version pririty over channel priority [adding option channel priority](https://github.com/openalea/action-build-publish-anaconda/issues/89)
 - working on CI to decide how to test packages before passing from rc to main when there are downward packages on main
 
 
-### January 12, 2025
+### January 12, 2026
 **32th Coding Sprint**
 - pre-tag CI on Adel, Wheatfspm, rsml
 - doxygen with stat_tool
