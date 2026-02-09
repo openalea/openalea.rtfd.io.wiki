@@ -2,6 +2,9 @@ Welcome to the wiki of the OpenAlea documentation, containing work yet to be upl
 
 Here is a list of all the information you can find here : 
 
+### Release
+- [Release 2025](wiki/Release-2025-announcement)
+
 ### Workshops & Seminars
 - [Latest Workshop June 2023](wiki/workshop)
 
