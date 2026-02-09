@@ -27,3 +27,5 @@ OpenAlea organization is proud to announce the release 2025 of OpenAlea platform
 ### Plant simulation and 3D reconstruction 
   - openalea.adel: 3D reconstruction of Maize and Wheat
   - openalea.weberpenn: 3D Generation of Trees from Parameters
+
+Details can be found [here](https://github.com/openalea/openalea.rtfd.io/blob/release/doc/release.md) #TODO change to the correct link
