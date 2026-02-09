@@ -6,7 +6,7 @@ OpenAlea organization is proud to announce the release 2025 of OpenAlea platform
   - openalea.mtg: Multiscale Tree Graph datastructure and algorithms 
   - openalea.rsml: Data format for Root System, compatible with MTG 
 
-**Software Platform and Scientific Workflow System **
+**Software Platform and Scientific Workflow System**
   - openalea.core: Main Component software formalisms and implementation 
   - openalea.visualea: Visual Programming Environment
   - openalea.grapheditor: Generic Graph Edition, interaction and Visualisation with OpenAlea/VisuAlea 
