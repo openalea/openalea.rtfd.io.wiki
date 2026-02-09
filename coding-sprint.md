@@ -1,3 +1,12 @@
+### February 09, 2026
+**36th Coding Sprint**
+- Release 2025 announcement
+- BUG CI, py 3.14 win + arm64
+
+### February 02, 2026
+**35th Coding Sprint**
+- Release 2025
+
 ### January 26, 2026
 **34th Coding Sprint**
 - Release 2025: `openalea.rsml`, `openalea.caribu`, `openalea.hydroroot`, `openalea.astk`, `openalea.ratp`
