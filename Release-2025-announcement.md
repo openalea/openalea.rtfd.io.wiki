@@ -24,7 +24,7 @@ OpenAlea organization is proud to announce the release 2025 of OpenAlea platform
   - openalea.hydroroot: Simulating and phenotyping Root Hydraulic Architecture
   - openalea.hydroshoot: Simulating Shoot Hydraulic Transport, Leaf Energy budget, and Gas Exchange Fluxes. 
   -  
-**simulation and 3D reconstruction **
+**simulation and 3D reconstruction**
   - openalea.adel: 3D reconstruction of Maize and Wheat
   - openalea.weberpenn: 3D Generation of Trees from Parameters
 
