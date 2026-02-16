@@ -8,7 +8,7 @@ The following packages have been released:
   - [openalea.rsml](https://rsml.readthedocs.io/en/latest/): Data format for Root System, compatible with MTG 
 
 **Software Platform and Scientific Workflow System**
-  - openalea.core: Main Component software formalisms and implementation 
+  - [openalea.core](https://openalea-core.readthedocs.io/en/latest/): Main Component software formalisms and implementation 
   - [openalea.visualea](https://visualea.readthedocs.io/en/latest/): Visual Programming Environment
   - [openalea.grapheditor](https://grapheditor.readthedocs.io/en/latest/): Generic Graph Edition, interaction and Visualisation with OpenAlea/VisuAlea 
   - [openalea.scipack](https://scipack.readthedocs.io/en/latest/): Scientific Python Stack for VisuAlea 
@@ -29,8 +29,7 @@ The following packages have been released:
   - [openalea.lpy](https://lpy.readthedocs.io/en/latest/): L-System Plant Simulation Environment 
   - [openalea.adel](https://adel.readthedocs.io/en/latest/): 3D reconstruction of Maize and Wheat
   - [openalea.weberpenn]: 3D Generation of Trees from Parameters
-
-!!!!! Manque phenomenal
+  - [openalea.phenomenal](https://phenomenal.readthedocs.io/en/stable/): 3D shoot architecture reconstruction and analysis for image-based plant phenotyping 
 
 Details about the release can be found in [the release notes](https://openalea.readthedocs.io/en/latest/release.html) 
 
@@ -40,11 +39,7 @@ The installation of the release relies on the [conda](https://conda-forge.org/do
 
 ```bash
 mamba create -n openalea -c openalea3 -c conda-forge openalea
+mamba activate openalea
 ```
 
-
-!!!!! je ne mettrais pas cette partie 
-The environment and the package can be installed also as follows:
-```bash
-mamba env create -f conda/environment.yml
-```
+"et voilà !"
