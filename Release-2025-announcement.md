@@ -3,9 +3,9 @@ We are proud to announce the release 2025 of OpenAlea platform!
 The following packages have been released:
 
 **Formalism and data structure**
-  - openalea.plantgl: 3D Plant Geometric Library 
-  - openalea.mtg: Multiscale Tree Graph datastructure and algorithms 
-  - openalea.rsml: Data format for Root System, compatible with MTG 
+  - [openalea.plantgl](https://plantgl.readthedocs.io/en/latest/): 3D Plant Geometric Library 
+  - [openalea.mtg](https://mtg.readthedocs.io/en/latest/): Multiscale Tree Graph datastructure and algorithms 
+  - [openalea.rsml](https://rsml.readthedocs.io/en/latest/): Data format for Root System, compatible with MTG 
 
 **Software Platform and Scientific Workflow System**
   - openalea.core: Main Component software formalisms and implementation 
@@ -16,30 +16,35 @@ The following packages have been released:
   - openalea.widgets: Jupyter Widgets for MTG, PlantGL, and LPy 
 
 **Light Interception & Ecophysiology**
-  - openalea.caribu: Light Intercetion by Plants
-  - openalea.ratp: Radiation, Absorption, Transpiration, and Photosynthesis
-  - openalea.spice: Fast Path Tracer for Light Interception
-  - openalea.astk: Sky luminance and sky sources from Weather data 
+  - [openalea.caribu](https://caribu.readthedocs.io/en/latest/): Light Intercetion by Plants
+  - [openalea.ratp](https://pyratp.readthedocs.io/): Radiation, Absorption, Transpiration, and Photosynthesis
+  - [openalea.spice](https://openalea-spice.readthedocs.io/en/stable/): Fast Path Tracer for Light Interception
+  - [openalea.astk](https://openalea-astk.readthedocs.io/en/latest/): Sky luminance and sky sources from Weather data 
 
 **Functional Plant Models**
-  - openalea.hydroroot: Simulating and phenotyping Root Hydraulic Architecture
-  - openalea.hydroshoot: Simulating Shoot Hydraulic Transport, Leaf Energy budget, and Gas Exchange Fluxes. 
+  - [openalea.hydroroot](https://hydroroot.readthedocs.io/en/latest/): Simulating and phenotyping Root Hydraulic Architecture
+  - [openalea.hydroshoot](https://hydroshoot.readthedocs.io/en/latest/): Simulating Shoot Hydraulic Transport, Leaf Energy budget, and Gas Exchange Fluxes. 
   
 **Simulation and 3D reconstruction**
-  - openalea.lpy: L-System Plant Simulation Environment 
-  - openalea.adel: 3D reconstruction of Maize and Wheat
-  - openalea.weberpenn: 3D Generation of Trees from Parameters
+  - [openalea.lpy](https://lpy.readthedocs.io/en/latest/): L-System Plant Simulation Environment 
+  - [openalea.adel](https://adel.readthedocs.io/en/latest/): 3D reconstruction of Maize and Wheat
+  - [openalea.weberpenn]: 3D Generation of Trees from Parameters
 
+!!!!! Manque phenomenal
 
-Details can be found in [the release notes](https://openalea.readthedocs.io/en/latest/release.html) 
+Details about the release can be found in [the release notes](https://openalea.readthedocs.io/en/latest/release.html) 
 
 ### Installation
-The release can be simply installed as follows:
+
+The installation of the release relies on the [conda](https://conda-forge.org/download/) / [mamba](https://mamba.readthedocs.io/en/latest/index.html) package manager, and it gets as simple as:
+
 ```bash
 mamba create -n openalea -c openalea3 -c conda-forge openalea
 ```
 
-The environement and the package can be installed also as follows:
+
+!!!!! je ne mettrais pas cette partie 
+The environment and the package can be installed also as follows:
 ```bash
 mamba env create -f conda/environment.yml
 ```
