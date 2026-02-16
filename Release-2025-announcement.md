@@ -9,11 +9,11 @@ The following packages have been released:
 
 **Software Platform and Scientific Workflow System**
   - openalea.core: Main Component software formalisms and implementation 
-  - openalea.visualea: Visual Programming Environment
-  - openalea.grapheditor: Generic Graph Edition, interaction and Visualisation with OpenAlea/VisuAlea 
-  - openalea.scipack: Scientific Python Stack for VisuAlea 
-  - openalea.oalab: Make your application reusable!
-  - openalea.widgets: Jupyter Widgets for MTG, PlantGL, and LPy 
+  - [openalea.visualea](https://visualea.readthedocs.io/en/latest/): Visual Programming Environment
+  - [openalea.grapheditor](https://grapheditor.readthedocs.io/en/latest/): Generic Graph Edition, interaction and Visualisation with OpenAlea/VisuAlea 
+  - [openalea.scipack](https://scipack.readthedocs.io/en/latest/): Scientific Python Stack for VisuAlea 
+  - [openalea.oalab](https://github.com/openalea/oalab): Make your application reusable!
+  - [openalea.widgets](https://oawidgets.readthedocs.io/en/latest/): Jupyter Widgets for MTG, PlantGL, and LPy 
 
 **Light Interception & Ecophysiology**
   - [openalea.caribu](https://caribu.readthedocs.io/en/latest/): Light Intercetion by Plants
