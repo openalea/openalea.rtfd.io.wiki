@@ -31,7 +31,7 @@ The following packages have been released:
   - openalea.weberpenn: 3D Generation of Trees from Parameters
 
 
-Details can be found in [the release notes](https://github.com/openalea/openalea.rtfd.io/blob/release/doc/release.md) #TODO change to the correct link
+Details can be found in [the release notes](https://openalea.readthedocs.io/en/latest/release.html) 
 
 ### Installation
 The release can be simply installed as follows:
