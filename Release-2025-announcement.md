@@ -28,7 +28,7 @@ The following packages have been released:
 **Simulation and 3D reconstruction**
   - [openalea.lpy](https://lpy.readthedocs.io/en/latest/): L-System Plant Simulation Environment 
   - [openalea.adel](https://adel.readthedocs.io/en/latest/): 3D reconstruction of Maize and Wheat
-  - [openalea.weberpenn]: 3D Generation of Trees from Parameters
+  - [openalea.weberpenn](https://visualea.readthedocs.io/en/latest/user/weberpenn.html): 3D Generation of Trees from Parameters
   - [openalea.phenomenal](https://phenomenal.readthedocs.io/en/stable/): 3D shoot architecture reconstruction and analysis for image-based plant phenotyping 
 
 Details about the release can be found in [the release notes](https://openalea.readthedocs.io/en/latest/release.html) 
