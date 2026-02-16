@@ -1,4 +1,4 @@
-OpenAlea organization is proud to announce the release 2025 of OpenAlea platform. In this 1st phase of release the following packages have been released:
+We are proud to announce the release 2025 of OpenAlea platform. In this 1st phase of release the following packages have been released:
 
 **FSPM formalism and data structure**
   - openalea.plantgl: 3D Plant Geometric Library 
