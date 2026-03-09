@@ -16,3 +16,15 @@
 - monocot leaves vs dicot
 - single vs compound leaves
 - parametric models vs static
+
+## Organization
+### Working Groups per thematic
+- several dev for each thematic
+- Meeting during weekly coding sprint
+- Method for collaborative dev
+
+### OpenAlea governance
+- Define an OpenAlea Board
+- Write share documents (OAEP like PEP)
+- Present package and document for OA community
+
