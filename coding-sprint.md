@@ -1,3 +1,18 @@
+### March 16, 2026
+**40th Coding Sprint**
+- stat-tools and sequence analysis, hydroroot software paper, vmappleT
+
+### March 02, 2026
+**39th Coding Sprint**
+- discussion around release 2026
+
+### February 23, 2026
+**38th Coding Sprint**
+
+### February 16, 2026
+**37th Coding Sprint**
+- refactoring vmappleT
+
 ### February 09, 2026
 **36th Coding Sprint**
 - Release 2025 announcement
