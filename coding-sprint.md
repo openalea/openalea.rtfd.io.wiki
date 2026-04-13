@@ -1,3 +1,17 @@
+### April 13, 2026
+**43th Coding Sprint**
+- colzette, l-egume, soil3ds
+
+### March 30, 2026
+**42th Coding Sprint**
+- colzette, l-egume, soil3ds
+- stat-tools and sequence analysis
+- DSS, weatherdata, agroservice
+
+### March 23, 2026
+**41st Coding Sprint**
+- stat-tools and sequence analysis
+
 ### March 16, 2026
 **40th Coding Sprint**
 - stat-tools and sequence analysis, hydroroot software paper, vmappleT
