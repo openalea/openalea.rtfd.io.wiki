@@ -41,4 +41,4 @@ Here is a list of all the information you can find here :
 - [How to contribute](wiki/contribute)
 
 ### Configuration
-- [configuration proposal] wiki/configuration)
+- [configuration proposal](wiki/configuration)
