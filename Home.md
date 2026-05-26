@@ -39,3 +39,6 @@ Here is a list of all the information you can find here :
 
 ### Contribute
 - [How to contribute](wiki/contribute)
+
+### Configuration
+- [configuration proposal] wiki/configuration)
