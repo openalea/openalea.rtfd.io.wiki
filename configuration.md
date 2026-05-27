@@ -1,7 +1,84 @@
 # Configuration
 
-## References
+## State of the art
 
-- ipython / jupyter
-- hydroroot
-- hydroshoot
+## Python configuration
+
+https://www.testmuai.com/blog/python-configuration-file/
+
+A python configuration is a file where we can modify how the program work without changing the code. We put the arguments in the command line. We can import JSON file, the JSON file is a configuration file. The JSON file have a structure in key-value pairs. 
+Python configuration files can be in different formats as INI and YAML too. 
+Choosing the file format for the python configurations files is essential, we choose this in function of various factors, as effectiveness. In the configuration file, comments are essential for understand the configuration settings. Configuration can be util for test automation, for example, the settings of a web application test: the URL of the web application, user's username, password.
+
+The first step is creating a directory for storing Python configuration files for a better organization. The next step is initializing the Python configuration files, creating a file using the right format and completing with the configuration settings. For the INI files, we can utilize the ConfigParser module, we import the class ConfigParser then we use the read() method to load the INI file. And we can access to the configuration values using the get() method specifying the section and the corresponding key. For JSON files, we can import json and with open(), we open the json file and then load the contents of the file using the load() function from the json module.
+
+### Choosing the right configuration file format
+
+https://www.testmuai.com/blog/python-configuration-file/
+
+We can choose the right file in function of their advantages and shortcomings. 
+The INI files have a easy-to-understand format and are compatible with multiple programming languages and the key-value pairs are organized into sections. And their shotcomings is they can't support complex data structures. The YAMAL files are also a easy-to-understand format but they aren't compatible with multiple programming languages. The advantages of JSON is the simplicity and compability. The syntax is similar to JavaScript objects but JSON have a strict syntax and a lack of comments. When we choose the right file, we have several factors as readability, flexibility and integration with tools and librairies.
+
+### Key-value pairs
+
+https://www.testmuai.com/blog/python-configuration-file/
+
+The key designate a configuration parameter, the value is the setting of this parameter. The sections regroup different functionalities of the parameters. 
+
+### Toml configuration file
+
+https://fr.wikipedia.org/wiki/TOML
+https://openalea.readthedocs.io/en/latest/development/guidelines.html
+
+Toml is also based on key-value format. The format of Toml use sections, key-value pairs and comment. In most cases, we can use setuptools, is a build system. With the build system, the python project became a package and the setuptools can read the configuration in the toml file. [build -system] mention which system build we are going to use, "requires" we put the system build.
+
+### IPython configuration
+
+https://ipython.readthedocs.io/en/stable/config/intro.html
+https://ipython.readthedocs.io/en/2.x/development/config.html?highlight=python
+
+A configuration object is a simple dictionary like class, theses classes are dotted attribute style access, for example "cfg.Foo.bar". A IPython singleton is any object which there is a single canonical instance. A SingletonConfigurable is a configurable class with a special method "instance()".  We can run Application without passing objects around everywhere. For instance, to get the current running Application instance, simply doing : "app = Application.instance()". The config change the values of a class. A configuration object is similar to a dictionary with more features as access by values. The config file is a Python script.
+For create configuration file, we need to put on the terminal "ipython profile create [username]". When we create a profile, the file  will be named ipython_config.py. The file contains an object c. This file modify an object. IPython can execute code, JSON can't.
+IPython can also use JSON file too, we can create the JSON file with ipython_config.json, and we put an object JSON equivalent to the ipython_config.py. In the python file, we modify an object and in JSON, the same but with a dictionary. We can use JSON file when we need to define a dictionary but JSON can't execute code. So we have to see what is the better option, if we need or not to execute code. 
+In IPython, all the configurable value can be set on the command line with this syntax ipython --ClassName.attribute=value, we choose the class we need to configurate, the attribute and the value we want to put. The command line do the same thing as the config file. Also the command line always override options set in a configuration file. We also can modify the config with the command %config but the changes wouldn't be saved, this only affect the current session, it's useful for testing.
+We can also run a IPython file with python, creating a configuration object, for example "c = Config()". And we start ipython with our configuration IPython.start_ipython(config=c) importing IPython. 
+
+A IPython profile is a directory, we create the profile with "ipython profile create foo". This directory contains configuration file, logs. The idea is that users often want to maintain a set of configuration files for different purposes, different environment IPython, for example a profile for NumPy or SymPy. The profile has their own configuration, this util for a better organization too.
+A Systemwide configuration is a configuration shared by everyone.
+
+
+### Jupyter configuration
+
+https://perso.univ-lyon1.fr/marc.buffat/COURS/BOOK_VALIDATION_HTML/config_jupyter.html
+
+### Dataclass
+
+
+
+
+
+
+
+### Bibliography
+
+https://www.testmuai.com/blog/python-configuration-file/
+https://ipython.readthedocs.io/en/2.x/development/config.html?highlight=python
+https://fr.wikipedia.org/wiki/TOML
+https://openalea.readthedocs.io/en/latest/development/guidelines.html
+https://ipython.readthedocs.io/en/stable/config/intro.html
+https://perso.univ-lyon1.fr/marc.buffat/COURS/BOOK_VALIDATION_HTML/config_jupyter.html
+
+
+# OpenAlea
+
+All OpenAlea project should be used with different package as package for build documentation, other one for package documentation and package source code and package tests. Also a README.md file with the name of project, the status of the project and installation instructions. OpenAlea use CI/CD, that are a system that allow to automate the building and testing. All the package can be tested automatically. The only thing that we need to do is adding a file in the project, and doing a push, a pull and create a tag. 
+In the OpenAlea, the documentation is written with Sphinx and ReadTheDocs build the documentation using the environment 
+
+## Package Resources
+
+We can include data files that is not a python file, this can be a JSON file, DDL. The resource is mandatory for your python source code to run. We can create specific directory, if the resource is so large, we can distribute as an external resource. The resource is only used in tests, we can add a test/data dir. 
+We also can access to file by using relative paths when the code will be cloned Git. We generally use this method in test file. Distributing as a package resource means include file who are not python file and be available. We can access on the file in a python code with importlib.resources.
+
+## Building the package
+
+We can build a conda package, OpenAlea use conda.
