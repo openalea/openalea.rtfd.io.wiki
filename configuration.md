@@ -114,3 +114,14 @@ If seed is not an integer and a list, seed would be None.
 The parameters_to_list function transform parameter to a list. The first step is verify if the parameter is not a list. The first case is the parameter is a string and start with range, we would replace range and convert to a list. In the other case, if the parameter is a float or a int, we convert this to a list with only 1 element.
 
 In conclusion, parameters convert yml in parameters. This code is specific to HydroRoot, the parameters are only usable by HydroRoot.
+
+# Hydroshoot 
+
+The JSON file is the configuration file with sections: simulation, planting, phenology, mtg_api, numerical_resolution, irradiance, energy, hydraulic, exchange, planting and soil.
+
+
+## io.py
+
+In model.py, we call inputs = io.HydroShootInputs(path_project=wd, path_weather=path_weather, user_params=params, scene=scene, write_result=write_result, path_output_file=path_output, **kwargs). Inputs take the parameters to build an object HydroShootInputs and inputs.params are the final parameters of the model. 
+
+The init function store the values ​​received as parameters. If the user share a parameter with the name of 'form_factors'
