@@ -82,3 +82,35 @@ We also can access to file by using relative paths when the code will be cloned 
 ## Building the package
 
 We can build a conda package, OpenAlea use conda.
+
+# Hydroroot
+
+## Parameters class
+
+The parameters in the python class **parameters**. The parameters are passed to the class by reading a yaml file, for example we have the file parameter.yml, the file serves to configurate a HydroRoot simulation. HydroRoot read an architecture file. If read_architecture is True, they generate automatically but if read_architecture is False, the parameters would generate the architecture. HydroRoot can be tested with many values for the same one parameter with a list of values.
+In the first step, we would read the yaml file and set the parameters variables, Parameters() create an object with all the parameters and read_file would read the yaml file. And we can access to the parameters  with parameter. as parameter.archi['primary_length']. We read the architecture file and build the MTG, the function root_builder build the MTG.
+
+
+## Dataclasses 
+
+We need first to import dataclass from dataclasses. The decorator @dataclass add automatically the special methods as ___init___, __repr___, __eq___ and more. field() configurate a parameter, this can be default.
+
+
+## init_parameter.py
+
+https://pyyaml.org/wiki/PyYAMLDocumentation
+https://docs.python.org/3/library/glob.html
+
+We have 4 import: numpy, yaml, pandas and glob. When we create the object parameters and we also read the yml file, the new parameters values would be these in the yml file. The Parameters class has 5 sections: archi, hydro, solute, exp and output. Each section would have new parameters from the yml file. These 5 sections are dictionaries. Parameters class first create 5 dictionaries with default parameters and the new parameters would be replaced from the yml file parameters. 
+Why we use dictionaries ? Because each section has their own fields, each section has key-value. The parameters are in the format key-value. The key is the parameter name, for example, in hydro they keys would be : k0, axial_conductance_data. And it's more organized and easy to read. 
+
+The __init__ function is a constructor, self is the object that I'm going to create. The function create 5 dictionaries with default values. Why we put first default values ? So we can use the object Parameters and to avoid errors as missing parameter.
+
+The read_file function has 2 parameters: self and filename is None by default. The method read the yml file that I put in the argument and set the class variables. The function first open the file and read as a dictionary because the yml file has a key-value format. The function yaml.load() convert the yml file into a python dictionary. We have 5 for loops, parameter is the dictionary that we obtained, archi, hydro, solute, exp and output are the keys from this dictionary. These are dictionaries, so we modify the values from the keys in archi with the new parameter from the yml file. The next step in the read_file function is that we transforme the parameters in list only if needed because HydroRoot can do many simulations, if the value is a list, this modify nothing. Why we don't close the file ? We should close the file. And after we initialize the calculation.
+
+The  init_calculation function is going to open the 2 files from archi['length_file'] and store the datas in archi['length_data']. The files from archi['lenght_file'] contains 2 columns: LR_length_mm  and relative_distance_to_tip. The loop browse each file from archi['length_file'], glob() finds pathnames using pattern, in this case the pattern f, d_path is the file path. We read the file with pandas, pd is a date with 2 columns and we sort the lines from pd and we add pd to self.archi['length_data']. After, we are going to see if set the seed to None if seed is not an integer nor a list of integer. If see is a String, d_path is the file path and we would remplace seed by a empty list and with linelist we would read all lines of the file and doing a list. And also convert the line to integer, if the line is an integer, we add the value, if not, we break.
+If seed is not an integer and a list, seed would be None.
+
+The parameters_to_list function transform parameter to a list. The first step is verify if the parameter is not a list. The first case is the parameter is a string and start with range, we would replace range and convert to a list. In the other case, if the parameter is a float or a int, we convert this to a list with only 1 element.
+
+In conclusion, parameters convert yml in parameters. This code is specific to HydroRoot, the parameters are only usable by HydroRoot.
