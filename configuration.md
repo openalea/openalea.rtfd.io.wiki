@@ -51,13 +51,6 @@ A Systemwide configuration is a configuration shared by everyone.
 
 https://perso.univ-lyon1.fr/marc.buffat/COURS/BOOK_VALIDATION_HTML/config_jupyter.html
 
-### Dataclass
-
-
-
-
-
-
 
 ### Bibliography
 
@@ -82,6 +75,7 @@ We also can access to file by using relative paths when the code will be cloned 
 ## Building the package
 
 We can build a conda package, OpenAlea use conda.
+
 
 # Hydroroot
 
@@ -118,10 +112,35 @@ In conclusion, parameters convert yml in parameters. This code is specific to Hy
 # Hydroshoot 
 
 The JSON file is the configuration file with sections: simulation, planting, phenology, mtg_api, numerical_resolution, irradiance, energy, hydraulic, exchange, planting and soil.
+The params.json file is one of the most important file for the configuration.
 
 
 ## io.py
 
 In model.py, we call inputs = io.HydroShootInputs(path_project=wd, path_weather=path_weather, user_params=params, scene=scene, write_result=write_result, path_output_file=path_output, **kwargs). Inputs take the parameters to build an object HydroShootInputs and inputs.params are the final parameters of the model. 
 
-The init function store the values ​​received as parameters. If the user share a parameter with the name of 'form_factors'
+The init function store the values ​​received as parameters. If the user share a parameter with the name of 'form_factors'. Then we create an object Params who read the JSON file.
+
+The HydroShootInputs class read the parameters with Params class. The params.json is read in the __init__ function. With self.params, we store the result in the params field. Params would read the json.file.
+The function __init__ in the HydroShootInputs class receives in the parameters: the directory of the project, the weather file and others. And we store these parameters, the **kwargs parameter store all the others arguments and put them in a dictionary.
+The params in __init__ would create a Params object (with all the sections in objects) and this object contains all the parameters from the model.
+The function verify_inputs() recover the object Params and check if params.irradiance.E_type the unit is valid. The files have to be coherent with the configuration params.json.
+
+
+## params.py
+
+https://www.geeksforgeeks.org/python/json-load-in-python/
+
+Params is a class receives 2 arguments: the path of the json file and a python dictionary. If user_params is None, we read the JSON file. If not, we use the dictionary, user_params contains all the sections of the params.json file, in a dictionary format. And the __init__ function would create object of the different section. The _get_user_params function would read the params.json file and convert this to a python dictionary with the function load() and return the dictionary.
+The _validate_user_params function would check if the dictionary respect the params_schema.json format, the params_schema.json contains how should be the format: the sections, the values, the keys and the types.
+The configuration is the params.json file, and params.py would read this file and convert each section in a python object.
+
+
+# Configuration
+
+The sections from HydroRoot are: archi, hydro, solute, exp and output.
+The sections from HydroShoot are: simulation, planting, phenology, mtg_api, numerical_resolution, irradiance, energy, hydraulic, exchange, planting and soil.
+
+HydroRoot and HydroShoot, both use hydraulic paramater. HydroRoot use in the exp section psi_e and HydroShoot use psi_min and psi_soil. We need to create a configuration class for HydroRoot and HydroShoot. I would first create a JSON file with HydroRoot and HydroShoot, with all the parameters and sections they contains. We can do a unique hydraulic section.
+
+A configuration class that can read a JSON file and choosing many sections with a tree of sections, each section would be a dictionary.
