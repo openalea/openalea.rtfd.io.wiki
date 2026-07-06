@@ -1,4 +1,23 @@
 
+### July 6, 2026
+**52d Coding Sprint**
+- light interception
+
+### June 29, 2026
+**51st Coding Sprint**
+
+### June 15, 2026
+**50th Coding Sprint**
+
+### June 8, 2026
+**49th Coding Sprint**
+
+### May 18, 2026
+**48th Coding Sprint**
+
+### May 11, 2026
+**47th Coding Sprint**
+
 ### May 4, 2026
 **46th Coding Sprint**
 - meeting with Louvain: adding Mecha, Granap packages to OpenAlea
