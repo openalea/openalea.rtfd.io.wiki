@@ -1,13 +1,15 @@
 
 ### July 6, 2026
 **52d Coding Sprint**
-- light interception
+- light interception: Caribu, Plantgl, ArchimedLigthpy
 
 ### June 29, 2026
 **51st Coding Sprint**
+- `openalea.core.config`:Internship L2 of Leticia
 
 ### June 15, 2026
 **50th Coding Sprint**
+- `openalea.core.config`:Internship L2 of Leticia
 
 ### June 8, 2026
 **49th Coding Sprint**
