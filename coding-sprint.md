@@ -1,4 +1,12 @@
-### April 22, 2026
+
+### May 4, 2026
+**46th Coding Sprint**
+- meeting with Louvain: adding Mecha, Granap packages to OpenAlea
+
+### April 27, 2026
+**45th Coding Sprint**
+
+### April 20, 2026
 **44th Coding Sprint**
 - caribu on colzette
 
