@@ -16,6 +16,7 @@
   - `cnw-grass`
   - `stat-tool`
   - `plantscan3d`
+  - `vMappleT`
   - `archicrop` ?
   - `metafspm` ?
   
