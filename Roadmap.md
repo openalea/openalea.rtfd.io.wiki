@@ -1,4 +1,20 @@
-# Roadmap 2026
+# Roadmap
+
+## Release of `openalea` packages
+
+- Update CI:
+  - `conda-forge` now releases on Python 3.14
+  - This implies dropping Python 3.10 support
+  - update miniforge
+  - New VSCode for Windows
+  - Nouvelle convention pour OpenGL sous linux (`cdt` -> `opengl` : https://conda-forge.org/docs/maintainer/knowledge_base.html#libgl) 
+- New packages:
+  - `cnw-grass`
+  - `stat-tool`
+  - `plantscan3d`
+  - `archicrop` ?
+  - `metafspm` ?
+  
 
 ## Architecture
 ### Provide share packages between different models
